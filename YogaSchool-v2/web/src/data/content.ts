@@ -1120,6 +1120,24 @@ export const teachers: Teacher[] = [
       "Tomoko first began practising yoga in Japan when she was 17 years old. When she moved to Australia she began training under Nicky Knoff and James Bryan at the Cairns Ashtanga Yoga School in 1997. She completed her first teacher training course with Nicky in 2006. Over the last 15 years she has completed all 9 levels of teacher training including: Discovery, Foundation, Intermediate, Advanced and Master levels as well as specialist yoga disciplines, including Chair yoga, Pregnancy yoga and Holistic yoga A&B.",
     ],
   },
+  /* New teachers (client edits Dec 2026, point 29). PLACEHOLDER profiles: the client is sending photos, titles and bios.
+     To finish one: replace /images/teachers/<slug>.jpg with the real portrait (fix width/height), then role, spec and bio. */
+  ...[
+    ["janetoxley", "Janet Oxley", "janet-oxley"],
+    ["donalducie", "Donal Ducie", "donal-ducie"],
+    ["saradurwardbrown", "Sara Durward Brown", "sara-durward-brown"],
+    ["lindsaywelch", "Lindsay Welch", "lindsay-welch"],
+    ["bronwynmasters", "Bronwyn Masters", "bronwyn-masters"],
+  ].map(
+    ([slug, name, file]): Teacher => ({
+      slug,
+      name,
+      role: "Teacher",
+      spec: "Full profile coming soon",
+      photo: { src: `/images/teachers/${file}.jpg`, alt: `${name}: photo coming soon`, width: 457, height: 640 },
+      bio: [`${name} is part of The Yoga School teaching team. A full profile is coming soon.`],
+    }),
+  ),
 ];
 
 /** Events page content copied word for word from the live site (theyogaschool.com.au/pages/events). */
