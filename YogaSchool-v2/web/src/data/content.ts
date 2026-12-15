@@ -1187,10 +1187,10 @@ export const classes: ClassItem[] = [
     ],
     tag: "Start here",
     image: {
-      src: "/images/gallery/DSC00112.jpg",
-      alt: "Students kneeling on their mats at the start of a class",
-      width: 2308,
-      height: 1299,
+      src: "/images/gallery/2026/yoga-2188.jpg",
+      alt: "Students kneeling on their mats at the start of class",
+      width: 1000,
+      height: 564,
     },
   },
   {
@@ -1204,10 +1204,10 @@ export const classes: ClassItem[] = [
     ],
     tag: null,
     image: {
-      src: "/images/gallery/DSC00140.jpg",
-      alt: "Students holding plank pose in a vinyasa sequence",
-      width: 2149,
-      height: 1395,
+      src: "/images/gallery/2026/yoga-2200.jpg",
+      alt: "Students moving through plank and downward dog",
+      width: 1000,
+      height: 644,
     },
   },
   {
@@ -1221,10 +1221,10 @@ export const classes: ClassItem[] = [
     ],
     tag: null,
     image: {
-      src: "/images/gallery/DSC00183.jpg",
-      alt: "A student in a strong revolved triangle pose",
-      width: 2049,
-      height: 1464,
+      src: "/images/gallery/2026/yoga-2293.jpg",
+      alt: "A student in headstand lowering her legs",
+      width: 1000,
+      height: 780,
     },
   },
   {
@@ -1239,10 +1239,10 @@ export const classes: ClassItem[] = [
     ],
     tag: "Everyone welcome",
     image: {
-      src: "/images/gallery/DSC00131.jpg",
-      alt: "A mixed class of students in warrior and triangle poses",
-      width: 2308,
-      height: 1299,
+      src: "/images/gallery/2026/yoga-2300.jpg",
+      alt: "A full class in triangle pose",
+      width: 1000,
+      height: 538,
     },
   },
   {
@@ -1326,10 +1326,10 @@ export const classes: ClassItem[] = [
     ],
     tag: "One-on-one",
     image: {
-      src: "/images/gallery/DSC00019edit.jpg",
-      alt: "A teacher giving a student a hands-on adjustment",
-      width: 5472,
-      height: 3080,
+      src: "/images/gallery/2026/yoga-a3622-2.jpg",
+      alt: "A teacher talking with a student, both seated on their mats",
+      width: 717,
+      height: 1000,
     },
   },
 ];
@@ -1741,8 +1741,8 @@ export const memberships: Membership[] = [
     badge: null,
     featured: false,
     ctaLabel: "Join Strength & Mobility Only",
-    // Momence checkout, as the live site's "Buy now" (momence.com/m/691590)
-    ctaUrl: "https://momence.com/The-Yoga-School/membership/Shoshin-only-membership-%3A-%2480-fortnightly/691590",
+    // Momence checkout, as the live site's "Buy now" (short link: the full Momence address still says "Shoshin")
+    ctaUrl: "https://momence.com/m/691590",
   },
 ];
 

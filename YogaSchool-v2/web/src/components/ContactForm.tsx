@@ -15,7 +15,6 @@ const ENQUIRIES = [
   "Yoga Only membership",
   "Everything membership",
   "Strength & Mobility Only membership",
-  "Teacher training",
   "Workplace wellbeing",
   "Gift vouchers",
 ];
