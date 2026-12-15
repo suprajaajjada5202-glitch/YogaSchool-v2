@@ -4,6 +4,7 @@ import { Reveal } from "@/components/Reveal";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { seo } from "@/lib/seo";
+import { gallery } from "@/data/content";
 
 export default function GalleryPage() {
   return (
@@ -60,7 +61,7 @@ export default function GalleryPage() {
                   <use href="#i-check" />
                 </svg>
               </span>
-              46 photos
+              {gallery.length} photos
             </p>{" "}
           </Reveal>{" "}
         </div>{" "}

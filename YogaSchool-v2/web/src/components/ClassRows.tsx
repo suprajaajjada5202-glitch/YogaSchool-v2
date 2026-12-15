@@ -18,7 +18,7 @@ function splitLead(text: string): [string, string] {
 
 /** Full class sections on /pages/classes (Supabase "classes" table, or the built-in list). A class that a home page
     modality card links to shows that card's photo, so the visitor lands on the same picture they clicked
-    (Shoshin, matched by both Strength and Mobility, shows the first: Strength). */
+    (Strength & Mobility, matched by both cards, shows the first: Strength). */
 export function ClassRows({ classes, modalities = [] }: { classes: ClassItem[]; modalities?: Modality[] }) {
   const image = (c: ClassItem) => modalities.find((m) => m.classMatch?.test(c.name))?.image ?? c.image;
   return (

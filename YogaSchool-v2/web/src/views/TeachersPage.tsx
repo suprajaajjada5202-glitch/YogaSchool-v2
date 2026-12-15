@@ -40,7 +40,7 @@ export default function TeachersPage() {
               Guided by <em>Master Teachers</em>
             </h1>{" "}
             <p className="lead">
-              All our teachers are trained exclusively by world-renowned Master Teachers Nicky Knoff and James Bryan. You are in
+              Our Knoff teachers are trained exclusively by world-renowned Master Teachers Nicky Knoff and James Bryan. You are in
               safe hands.
             </p>{" "}
             <div className="page-hero__actions">
@@ -50,8 +50,8 @@ export default function TeachersPage() {
                   <use href="#i-arrow" />
                 </svg>
               </Link>
-              <Link className="btn btn--outline" href="/pages/teacher-training">
-                Teacher training
+              <Link className="btn btn--outline" href="/pages/knoff-yoga">
+                About Knoff Yoga
               </Link>
             </div>{" "}
           </Reveal>{" "}

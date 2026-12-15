@@ -121,10 +121,11 @@ export async function getMemberships(): Promise<Membership[]> {
     ctaUrl: p.cta_url ?? "/pages/contact-us",
   }));
 }
+/* Pass groups in the client's order (Dec 2026): Class passes, Drop in, Chair Yoga, then Unlimited and Private */
 const GROUPS: [string, string][] = [
+  ["class_pass", "Class passes"],
   ["drop_in", "Drop in"],
   ["chair", "Chair Yoga passes"],
-  ["class_pass", "Class passes"],
   ["unlimited", "Unlimited passes"],
   ["private", "Private classes"],
 ];

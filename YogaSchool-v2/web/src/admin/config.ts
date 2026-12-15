@@ -178,7 +178,7 @@ export const TYPES: Record<string, ContentType> = {
       F("level", "Level", "text", { half: true }),
       F("class_slug", "Links to class", "text", {
         half: true,
-        help: "Optional: the class web address name, e.g. yin, l1, all, shoshin.",
+        help: "Optional: the class web address name, e.g. yin, l1, all, strength-mobility.",
       }),
       F("book_url", "Booking link", "url", { half: true, help: "Optional. Empty = scrolls to the Momence booking widget." }),
       F("notes", "Note shown to students", "text"),

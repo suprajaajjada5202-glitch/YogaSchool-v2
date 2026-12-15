@@ -136,8 +136,8 @@
   },
   "about": {
     "path": "/pages/about",
-    "title": "About | The Yoga School Cairns",
-    "description": "The only yoga school in Cairns with true Master Teachers. Learn about Knoff Yoga, our teachers and our air-purified Edge Hill studio.",
+    "title": "About Us | The Yoga School Cairns",
+    "description": "Cairns’ longest-running yoga school: Knoff Yoga, General Yoga, Yin Yoga, Chair Yoga, Strength and Mobility, taught by an experienced team in Edge Hill.",
     "canonical": "https://theyogaschool.com.au/pages/about",
     "ogType": "website",
     "ogImage": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/photo-gallery/updated/DSC00182.jpg",
@@ -178,6 +178,28 @@
         ]
       }
     ]
+  },
+  "knoff-yoga": {
+    "path": "/pages/knoff-yoga",
+    "title": "Knoff Yoga | The Yoga School Cairns",
+    "description": "Knoff Yoga combines the precision of Iyengar Yoga with the strength and flow of Ashtanga Yoga. Learn about the system taught by our Knoff-trained teachers in Cairns.",
+    "canonical": "https://theyogaschool.com.au/pages/knoff-yoga",
+    "ogType": "website",
+    "ogImage": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/photo-gallery/updated/DSC00182.jpg",
+    "headerLight": true,
+    "momence": false,
+    "jsonLd": []
+  },
+  "benefits": {
+    "path": "/pages/benefits",
+    "title": "Benefits of Practice | The Yoga School Cairns",
+    "description": "How regular yoga, strength and mobility practice can improve how you move, feel and live, with experienced teachers at The Yoga School Cairns.",
+    "canonical": "https://theyogaschool.com.au/pages/benefits",
+    "ogType": "website",
+    "ogImage": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/photo-gallery/updated/DSC00182.jpg",
+    "headerLight": true,
+    "momence": false,
+    "jsonLd": []
   },
   "blog-healthy-vs-stagnant": {
     "path": "/pages/blog-healthy-vs-stagnant",
@@ -547,7 +569,7 @@
   "classes": {
     "path": "/pages/classes",
     "title": "Classes | The Yoga School Cairns",
-    "description": "Knoff Yoga Levels 1–3, All Levels, Yin Yoga, Chair Yoga, Shoshin strength & mobility, and private sessions in Cairns.",
+    "description": "Knoff Yoga (3 levels of study), General Yoga, Yin Yoga, Chair Yoga, Strength and Mobility classes, and private sessions in Cairns.",
     "canonical": "https://theyogaschool.com.au/pages/classes",
     "ogType": "website",
     "ogImage": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/photo-gallery/updated/DSC00182.jpg",
@@ -1014,51 +1036,6 @@
       }
     ]
   },
-  "teacher-training": {
-    "path": "/pages/teacher-training",
-    "title": "Teacher Training | The Yoga School Cairns",
-    "description": "Yoga Alliance registered (RYS200 and RYS300) Knoff Yoga teacher training in Cairns with Master Teachers Nicky Knoff and James Bryan.",
-    "canonical": "https://theyogaschool.com.au/pages/teacher-training",
-    "ogType": "website",
-    "ogImage": "https://i.ytimg.com/vi/X9W4SDA4m8Q/maxresdefault.jpg",
-    "headerLight": true,
-    "momence": false,
-    "jsonLd": [
-      {
-        "@context": "https://schema.org",
-        "@type": [
-          "HealthClub",
-          "LocalBusiness"
-        ],
-        "name": "The Yoga School",
-        "alternateName": "The Yoga School Cairns",
-        "url": "https://theyogaschool.com.au/",
-        "logo": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/Site_Logo2.png",
-        "image": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/photo-gallery/updated/DSC00182.jpg",
-        "description": "Authentic Knoff Yoga school in Cairns with Master Teachers Nicky Knoff and James Bryan. 3 levels of study and 20 classes a week. Beginners are always welcome.",
-        "telephone": "+61 412 499 700",
-        "email": "info@theyogaschool.com.au",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Suite 14, Piccones Village, 159-161 Pease Street",
-          "addressLocality": "Edge Hill",
-          "addressRegion": "QLD",
-          "postalCode": "4870",
-          "addressCountry": "AU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": -16.9119336,
-          "longitude": 145.7398414
-        },
-        "sameAs": [
-          "https://www.facebook.com/theyogaschoolaustralia/",
-          "https://www.instagram.com/theyogaschoolcairns/",
-          "https://www.youtube.com/@theyogaschoolcairns5508"
-        ]
-      }
-    ]
-  },
   "teachers": {
     "path": "/pages/teachers",
     "title": "Teachers | The Yoga School Cairns",
@@ -1152,7 +1129,7 @@
   "timetable": {
     "path": "/pages/timetable",
     "title": "Timetable | The Yoga School Cairns",
-    "description": "Live class timetable for The Yoga School Cairns. Book Knoff Yoga, Yin, Chair, Shoshin strength and mobility classes online.",
+    "description": "Live class timetable for The Yoga School Cairns. Book Knoff Yoga, General Yoga, Yin, Chair, Strength and Mobility classes online.",
     "canonical": "https://theyogaschool.com.au/pages/timetable",
     "ogType": "website",
     "ogImage": "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/photo-gallery/updated/DSC00182.jpg",

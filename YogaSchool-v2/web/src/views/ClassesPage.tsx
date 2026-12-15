@@ -14,7 +14,8 @@ export default async function ClassesPage() {
   const [all] = await Promise.all([getClasses()]);
   // Brochure order, matched by class name so it holds whatever sort numbers or web addresses /admin has.
   // Knoff Yoga levels first; everything else goes under "Other styles of yoga" (unlisted classes keep /admin order).
-  const KF = [/^level 1\b/i, /^level 2\b/i, /^level 3\b/i, /^all level/i, /^combined/i, /^chair/i];
+  // Names may or may not start with "Knoff " (built-in list: "Knoff Level 1", "Knoff All Levels & Combined")
+  const KF = [/^(knoff )?level 1\b/i, /^(knoff )?level 2\b/i, /^(knoff )?level 3\b/i, /^(knoff )?all level/i, /^(knoff )?combined/i, /^chair/i];
   const OTHER = [/^general yoga\b(?!.*beginner)/i, /^general yoga\b.*beginner/i, /^yin\b/i];
   const rank = (list: RegExp[], name: string) => {
     const i = list.findIndex((re) => re.test(name));
@@ -26,7 +27,7 @@ export default async function ClassesPage() {
   const classes = [...kfClasses, ...otherClasses];
   // "Level N" class section, whatever web address name it was given in /admin
   const levelHref = (n: number) =>
-    `#class-${classes.find((c) => new RegExp(`^level ${n}\\b`, "i").test(c.name))?.slug ?? `l${n}`}`;
+    `#class-${classes.find((c) => new RegExp(`^(knoff )?level ${n}\\b`, "i").test(c.name))?.slug ?? `l${n}`}`;
   return (
     <>
       {" "}
@@ -61,8 +62,13 @@ export default async function ClassesPage() {
               Find your <em>practice</em>
             </h1>{" "}
             <p className="lead">
-              We offer 3 levels of study and 24 classes a week for a comprehensive yoga education. Students of all levels of
-              experience can benefit from the classes we teach.
+              At The Yoga School, we offer a diverse range of classes to support different needs, abilities and levels of
+              experience.
+            </p>
+            <p>
+              Our classes include Knoff Yoga (with 3 levels of study), General Yoga, Yin Yoga, Chair Yoga, Strength and
+              Mobility. Each offers a different approach to improving movement, building strength and supporting overall
+              wellbeing.
             </p>{" "}
             <div className="page-hero__actions">
               <Link className="btn btn--primary" href="/pages/timetable">
@@ -175,11 +181,13 @@ export default async function ClassesPage() {
           </Reveal>{" "}
           <Reveal delay={1} className="prose prose-lg">
             <p>
-              As your experience progresses, you can still continue to attend the lower level classes. This has many benefits,
-              especially maintaining the poses you have already learnt. You also shouldn’t necessarily work at your edge or
-              highest intensity during every practice. Have both challenging and then also less intense practice days. Your body
-              and mind will appreciate it. This helps keep you motivated and inspired and also gives you access to a greater
-              variety of classes and times to fit your schedule.
+              As your experience and practice develop, you can continue to enjoy classes at all levels. There is value in
+              revisiting familiar poses, refining your technique and exploring different approaches to movement and practice.
+            </p>
+            <p>
+              You don’t need to work at your edge or highest intensity in every class. A balance of more challenging and
+              gentler practices allows your body and mind to recover, while keeping your practice varied, sustainable and
+              enjoyable. It also gives you greater flexibility to choose a class that suits your needs, energy and schedule.
             </p>
           </Reveal>{" "}
         </div>{" "}

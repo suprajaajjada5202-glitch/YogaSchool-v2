@@ -53,7 +53,7 @@ const PLAN_LOOKS: [RegExp, string, ReactNode][] = [
     </g>,
   ],
   [
-    /shoshin|strength|mobility/i,
+    /strength|mobility/i,
     "sky",
     <g fill="currentColor">
       <rect x="5.5" y="6.5" width="3" height="11" rx="1" />

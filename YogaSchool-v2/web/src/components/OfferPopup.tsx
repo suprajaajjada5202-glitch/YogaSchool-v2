@@ -93,7 +93,7 @@ export function OfferPopup() {
         </h2>
         <p className="offer__lead">Unlimited classes for 30 days, across:</p>
         <ul className="offer__styles" aria-label="Included classes">
-          {["Knoff", "Yin", "Chair", "Strength", "Mobility"].map((s) => (
+          {["Knoff Yoga", "General Yoga", "Yin Yoga", "Chair Yoga", "Strength", "Mobility"].map((s) => (
             <li key={s}>{s}</li>
           ))}
         </ul>

@@ -1,4 +1,5 @@
-/* Converted from the static page; interactive parts are React components. */
+/* /pages/about: "The Yoga School - about us" (client copy, Dec 2026), then "Why students choose us" (moved here from the
+   old combined About page) and the studio. Knoff Yoga has its own page (KnoffYogaPage), as does Benefits of practice. */
 import { Reveal } from "@/components/Reveal";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
@@ -32,16 +33,16 @@ export default function AboutPage() {
                 <li>
                   <Link href="/pages/home">Home</Link>
                 </li>
-                <li aria-current="page">About</li>
+                <li aria-current="page">About us</li>
               </ol>
             </nav>{" "}
-            <p className="eyebrow">About the school</p>{" "}
+            <p className="eyebrow">The Yoga School: about us</p>{" "}
             <h1>
-              Steeped in <em>authentic</em> yoga
+              Experience, tradition and <em>a practice for life</em>
             </h1>{" "}
             <p className="lead">
-              Our passion is to share the physical, mental and spiritual benefits of yoga, the way it has been taught by Master
-              Teachers Nicky Knoff and James Bryan for decades.
+              The Yoga School is Cairns’ longest-running yoga school, with a long history of teaching, learning and sharing the
+              practice of yoga.
             </p>{" "}
             <div className="page-hero__actions">
               <Link className="btn btn--primary" href="/pages/classes">
@@ -58,12 +59,13 @@ export default function AboutPage() {
           <Reveal delay={1} className="arch">
             {" "}
             <div className="arch__frame">
-              <img loading="lazy"
+              <img
+                loading="lazy"
                 decoding="async"
-                src="/images/gallery/hero_DSC00182.jpg"
-                alt="A full class practising triangle pose in The Yoga School studio"
-                width="1920"
-                height="1080"
+                src="/images/headers/about-community.jpg"
+                alt="Two students kneeling in front of The Yoga School logo"
+                width="1600"
+                height="1146"
               />
             </div>{" "}
             <p className="arch__badge">
@@ -72,12 +74,54 @@ export default function AboutPage() {
                   <use href="#i-check" />
                 </svg>
               </span>
-              Trained by Master Teachers
+              Cairns’ longest-running yoga school
             </p>{" "}
           </Reveal>{" "}
         </div>{" "}
       </section>{" "}
-      <section className="section" aria-labelledby="did-title">
+      <section className="section" aria-label="Our story">
+        {" "}
+        <div className="container">
+          {" "}
+          <div className="split split--even">
+            {" "}
+            <Reveal className="prose prose-lg">
+              <p>
+                Over the years, we’ve built a strong community of dedicated teachers and students. Some of our teachers and
+                students have been part of the school for more than a decade, bringing continuity, experience and a genuine
+                sense of community to everything we do.
+              </p>{" "}
+              <p>
+                Yoga remains at the heart of The Yoga School, with a diverse range of classes including Knoff Yoga, General
+                Yoga, Yin Yoga and Chair Yoga. Our program also includes Strength and Mobility, offering different ways to build
+                strength, improve movement and support overall wellbeing.
+              </p>{" "}
+              <p>
+                Whether you’re new to yoga or have been practising for years, our experienced teaching team offers a welcoming
+                place to learn, develop and maintain your practice.
+              </p>
+            </Reveal>{" "}
+            <Reveal delay={1} className="arch">
+              {" "}
+              <div className="arch__frame">
+                <img
+                  decoding="async"
+                  src="/images/gallery/2026/yoga-2305.jpg"
+                  alt="Two students in seated forward bends in front of the studio logo"
+                  width="1000"
+                  height="751"
+                  loading="lazy"
+                />
+              </div>{" "}
+            </Reveal>{" "}
+          </div>{" "}
+          <Reveal as="p" className="statement">
+            One Studio. Four Approaches. More Ways to Move Better.
+          </Reveal>{" "}
+        </div>{" "}
+      </section>{" "}
+      <Wave />{" "}
+      <section className="section section--tint" style={{ paddingTop: "var(--s-6)" }} aria-labelledby="did-title">
         {" "}
         <div className="container">
           {" "}
@@ -89,13 +133,22 @@ export default function AboutPage() {
           </Reveal>{" "}
           <ul className="did">
             <Reveal as="li">
-              <p>The Yoga School has a strong foundation in traditional yoga, with experienced teachers who bring a depth of knowledge to their teaching.</p>
+              <p>
+                The Yoga School has a strong foundation in traditional yoga, with experienced teachers who bring a depth of
+                knowledge to their teaching.
+              </p>
             </Reveal>
             <Reveal as="li">
-              <p>Our Knoff-trained teachers were taught by Master Teachers Nicky and James Knoff, carrying forward the knowledge and traditions developed through their many years of teaching.</p>
+              <p>
+                Our Knoff-trained teachers were taught by Master Teachers Nicky and James Knoff, carrying forward the knowledge
+                and traditions developed through their many years of teaching.
+              </p>
             </Reveal>
             <Reveal as="li">
-              <p>We offer a range of yoga styles and classes, with an emphasis on quality teaching, sound principles and practices that have stood the test of time.</p>
+              <p>
+                We offer a range of yoga styles and classes, with an emphasis on quality teaching, sound principles and
+                practices that have stood the test of time.
+              </p>
             </Reveal>
           </ul>{" "}
           <ul className="did" style={{ marginTop: "var(--s-3)", counterReset: "did 3" }}>
@@ -104,7 +157,7 @@ export default function AboutPage() {
               <p>Our school is steeped in authenticity and knowledge of traditional yoga.</p>
             </Reveal>
             <Reveal as="li">
-              <strong>All our teachers are trained exclusively by these world renowned Master Teachers</strong>
+              <strong>Our Knoff teachers are trained exclusively by these world renowned Master Teachers</strong>
               <p>You are in safe hands</p>
             </Reveal>
             <Reveal as="li">
@@ -114,15 +167,21 @@ export default function AboutPage() {
               </p>
             </Reveal>
             <Reveal as="li">
-              <strong>We run and host regular workshops and teacher training courses</strong>
+              <strong>We run and host regular workshops and events</strong>
               <p>So you can continue with your education.</p>
             </Reveal>
             <Reveal as="li">
               <strong>We use top of the range mats and props during practice</strong>
               <p>No need to bring anything but yourself and a towel.</p>
             </Reveal>
+            <Reveal as="li">
+              <p>
+                Our Strength &amp; Mobility classes build functional strength, flexibility and balance, helping you move better
+                and feel stronger in everyday life.
+              </p>
+            </Reveal>
           </ul>{" "}
-          <div className="stats-row">
+          <div className="stats-row stats-row--3">
             {" "}
             <Reveal className="tile stat stat--navy">
               <p className="stat__value">24</p>
@@ -130,7 +189,7 @@ export default function AboutPage() {
             </Reveal>{" "}
             <Reveal delay={1} className="tile stat stat--teal">
               <p className="stat__value">3</p>
-              <p className="stat__label">Levels of study, plus Yin, Chair, Strength & Mobility</p>
+              <p className="stat__label">Levels of Knoff Yoga, plus General, Yin, Chair, Strength &amp; Mobility</p>
             </Reveal>{" "}
             <Reveal delay={2} className="tile stat stat--pink">
               <p className="stat__value">
@@ -138,87 +197,10 @@ export default function AboutPage() {
               </p>
               <p className="stat__label">Combined teaching experience of our Master Teachers</p>
             </Reveal>{" "}
-            <Reveal delay={3} className="tile stat">
-              <p className="stat__value">
-                99.99<small>%</small>
-              </p>
-              <p className="stat__label">Of airborne particles removed in our purified studio</p>
-            </Reveal>{" "}
           </div>{" "}
         </div>{" "}
       </section>{" "}
-      <Wave />{" "}
-      <section className="section section--tint" style={{ paddingTop: "var(--s-6)" }} aria-labelledby="knoff-title">
-        {" "}
-        <div className="container">
-          {" "}
-          <div className="split split--even">
-            {" "}
-            <Reveal>
-              {" "}
-              <p className="eyebrow">Knoff Yoga definition</p>{" "}
-              <h2 id="knoff-title">
-                The body and mind are <em>two sides of the same coin</em>
-              </h2>{" "}
-              <div className="prose prose-lg">
-                <p>
-                  Knoff Yoga is a traditional style of Hatha Yoga, which utilises the body as a vehicle/tool to increase
-                  awareness. All of the techniques—meditation, breath-work, postures, relaxation and philosophy—are designed to
-                  turn the mind inwards. The idea is to be in the present moment, not thinking about the past or projecting into
-                  the future
-                </p>{" "}
-                <p>
-                  Being aware of our body and breath is a fantastic way to gain insight into our particular emotional and mental
-                  states. Using the techniques of Knoff Yoga, we then have the option to make changes in our physical health and
-                  mind-states, if we wish.
-                </p>
-              </div>{" "}
-            </Reveal>{" "}
-            <Reveal delay={1} className="arch">
-              {" "}
-              <div className="arch__frame">
-                <img
-                  decoding="async"
-                  src="/images/gallery/DSC00200.jpg"
-                  alt="Students sitting cross-legged in meditation"
-                  width="1000"
-                  height="563"
-                  loading="lazy"
-                />
-              </div>{" "}
-            </Reveal>{" "}
-          </div>{" "}
-          <Reveal as="p" className="statement">
-            Knoff Yoga is designed to enhance our wellbeing on every level. More strength, more flexibility, more clarity, more
-            energy—and all from a centre of emotional balance.
-          </Reveal>{" "}
-          <div className="split split--even">
-            {" "}
-            <Reveal className="prose prose-lg">
-              <p>
-                The concepts behind Knoff Yoga are simple and easy to understand. The body and mind are two sides of the same
-                coin. What we do with one affects the other. You cannot have a thought without it affecting the body and you
-                cannot activate the body without it impacting on the mind. They are one.
-              </p>{" "}
-              <p>
-                Increased awareness, combined with increased mobility and vitality, gives you the opportunity to make the most of
-                your precious life.
-              </p>{" "}
-              <p>
-                Most people come into Yoga with a physical issue they wish to resolve, e.g. bad back, high levels of stress, or
-                starting to feel old, etc. The goal of Knoff Yoga is to give you the tools and encouragement to make positive
-                changes in the direction you choose.
-              </p>
-            </Reveal>{" "}
-            <Reveal delay={1}>
-              <blockquote className="pull" style={{ margin: 0 }}>
-                Life has provided you with a vehicle. Knoff Yoga is the owner’s manual.<cite>The Knoff Yoga philosophy</cite>
-              </blockquote>
-            </Reveal>{" "}
-          </div>{" "}
-        </div>{" "}
-      </section>{" "}
-      <section className="section" aria-labelledby="air-title">
+      <section className="section" aria-labelledby="studio-title">
         {" "}
         <div className="container split split--rev">
           {" "}
@@ -247,16 +229,10 @@ export default function AboutPage() {
           </Reveal>{" "}
           <Reveal delay={1}>
             {" "}
-            <p className="eyebrow">Our studio</p>{" "}
-            <h2 id="air-title">
-              Clean air for <em>better breathing</em>
+            <p className="eyebrow">Visit us</p>{" "}
+            <h2 id="studio-title">
+              Our <em>studio</em>
             </h2>{" "}
-            <p className="lead">
-              Because breathing is one of the most important aspects of yoga practice, our air-conditioned studio is fitted with
-              powerful air purifiers. These units remove up to 99.99% of airborne particles such as dust, allergens, mould spores
-              and chemical pollutants. Practicing yoga in this clean air environment leaves you regenerated, energetic and
-              healthy.
-            </p>{" "}
             <ul className="ticks">
               {" "}
               <li>
@@ -285,8 +261,8 @@ export default function AboutPage() {
                   <use href="#i-arrow" />
                 </svg>
               </Link>
-              <Link className="btn btn--outline" href="/pages/teacher-training">
-                Learn about our Teacher Training courses
+              <Link className="btn btn--outline" href="/pages/knoff-yoga">
+                About Knoff Yoga
               </Link>
             </div>{" "}
           </Reveal>{" "}

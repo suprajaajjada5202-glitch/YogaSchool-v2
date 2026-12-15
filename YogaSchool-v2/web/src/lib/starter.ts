@@ -29,7 +29,8 @@ function classSlug(name: string) {
   const n = name.toLowerCase();
   if (n.includes("yin")) return "yin";
   if (n.includes("chair")) return "chair";
-  if (n.includes("shoshin")) return "shoshin";
+  if (n.includes("shoshin") || n.includes("strength") || n.includes("mobility")) return "strength-mobility";
+  if (n.includes("general")) return "general";
   if (n.includes("introduction") || /level\s*1\b/.test(n)) return "l1";
   if (/level\s*2/.test(n)) return "l2";
   if (n.includes("intermediate") || /level\s*3/.test(n)) return "l3";

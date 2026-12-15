@@ -8,7 +8,7 @@ const COLUMNS: { title: string; links: [label: string, href: string][] }[] = [
     links: [
       ["Classes", "/pages/classes"],
       ["Timetable", "/pages/timetable"],
-      ["Prices", "/pages/prices"],
+      ["Pricing", "/pages/prices"],
       ["New Student Registration", "/pages/NewStudentRegistration"],
       ["Gift Vouchers", "/gift-vouchers"],
       ["Workplace Wellbeing", "/workplace-wellbeing"],
@@ -17,10 +17,10 @@ const COLUMNS: { title: string; links: [label: string, href: string][] }[] = [
   {
     title: "Studio",
     links: [
-      ["About", "/pages/about"],
+      ["About Us", "/pages/about"],
+      ["Knoff Yoga", "/pages/knoff-yoga"],
       ["Teachers", "/pages/teachers"],
       ["Gallery", "/pages/photo-gallery"],
-      ["Teacher Training", "/pages/teacher-training"],
       ["Testimonials", "/pages/testimonials"],
       ["Contact", "/pages/contact-us"],
     ],

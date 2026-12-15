@@ -46,7 +46,8 @@ export default async function PricesPage() {
               Affordable, <em>unlimited</em> yoga
             </h1>{" "}
             <p className="lead">
-              Cairns’ most affordable and friendly yoga studio. Memberships, class passes, casual drop-ins and private sessions.
+              Cairns’ most affordable and friendly studio for yoga, strength and mobility. Memberships, class passes, casual drop-ins
+              and private sessions.
             </p>{" "}
             <div className="page-hero__actions">
               <a
@@ -100,18 +101,28 @@ export default async function PricesPage() {
             {" "}
             <Reveal className="promo__card">
               {" "}
-              <img
-                decoding="async"
-                src="/images/offer-banner.png"
-                alt="Introduction offer, 30 days for $99. Knoff Yoga, Yin Yoga, Chair Yoga, Strength and Mobility classes"
-                width="708"
-                height="263"
-                loading="lazy"
-              />{" "}
+              {/* Same photo and $99 badge as the new-student popup on the home page */}
+              <div className="promo__photo">
+                <img
+                  decoding="async"
+                  src="/images/gallery/DSC00131.jpg"
+                  alt="A mixed class of students in warrior and triangle poses"
+                  width="1000"
+                  height="563"
+                  loading="lazy"
+                />
+                <p className="offer__badge" aria-label="30 days for $99">
+                  <b>$99</b>
+                  <span>30 days</span>
+                </p>
+              </div>{" "}
               <div>
                 {" "}
                 <h3>New to The Yoga School?</h3>{" "}
-                <p>30 days of unlimited classes for $99 across Knoff, Yin, Chair, Strength and Mobility. Conditions apply.</p>{" "}
+                <p>
+                  30 days of unlimited classes for $99 across Knoff Yoga, General Yoga, Yin Yoga, Chair Yoga, Strength &amp;
+                  Mobility. Conditions apply.
+                </p>{" "}
                 <a
                   className="btn btn--primary btn--sm"
                   href="https://momence.com/The-Yoga-School/membership/30-days-$99-NS-intro-offer-special!/113989"
@@ -241,14 +252,6 @@ export default async function PricesPage() {
               </div>
             </Reveal>
           </PassesList>{" "}
-          <Reveal className="section-foot">
-            <Link className="btn btn--outline" href="/pages/teacher-training">
-              Learn about our Teacher Training courses{" "}
-              <svg aria-hidden="true">
-                <use href="#i-arrow" />
-              </svg>
-            </Link>
-          </Reveal>{" "}
         </div>{" "}
       </section>{" "}
       <JsonLd data={seo("prices").jsonLd} />

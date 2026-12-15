@@ -21,7 +21,7 @@ export const MOMENCE_STUDIO_URL = "https://momence.com/u/The-Yoga-School";
 export const BOOK_URL = "/pages/timetable";
 
 /* ---------- Main menu (components/Header.tsx, components/MegaMenu.tsx) ----------
-   Laid out to the client's mockup: Classes ▾ · Timetable · Memberships · Workshops · About ▾ · Shop, then "Book a Class".
+   Laid out to the client's mockup: Classes ▾ · Timetable · Pricing · Workshops · About ▾ · Shop, then "Book a Class".
    Every page the old site's menu linked to is still in here, once: the pages the mockup's bar leaves out sit in the
    Classes and About mega menus. Links starting with http (Momence) open in a new tab. */
 
@@ -50,7 +50,7 @@ export const NAV: NavEntry[] = [
       {
         title: "Classes",
         links: [
-          { href: "/pages/classes", label: "Classes & levels", sub: "Knoff Yoga, Yin, Chair & Shoshin" },
+          { href: "/pages/classes", label: "Classes & levels", sub: "Knoff, General, Yin, Chair, Strength & Mobility" },
           { href: "/pages/prices#passes", label: "Class passes", sub: "Drop-ins & class packs" },
           { href: "/gift-vouchers", label: "Gift vouchers", sub: "Give the gift of yoga" },
         ],
@@ -65,7 +65,7 @@ export const NAV: NavEntry[] = [
       {
         title: "Go deeper",
         links: [
-          { href: "/pages/teacher-training", label: "Teacher Training", sub: "With the Masters" },
+          { href: "/pages/events", label: "Workshops & events", sub: "Continue your education" },
           { href: "/workplace-wellbeing", label: "Workplace Wellbeing", sub: "Yoga for your team" },
         ],
       },
@@ -89,7 +89,7 @@ export const NAV: NavEntry[] = [
     },
   },
   { label: "Timetable", href: "/pages/timetable" },
-  { label: "Memberships", href: "/pages/prices" },
+  { label: "Pricing", href: "/pages/prices" },
   { label: "Workshops", href: "/pages/events" },
   {
     label: "About",
@@ -98,7 +98,9 @@ export const NAV: NavEntry[] = [
       {
         title: "Our school",
         links: [
-          { href: "/pages/about", label: "About us", sub: "Our story & Knoff Yoga" },
+          { href: "/pages/about", label: "The Yoga School", sub: "About us" },
+          { href: "/pages/knoff-yoga", label: "Knoff Yoga", sub: "Steeped in authentic yoga" },
+          { href: "/pages/benefits", label: "Benefits of practice", sub: "Move, feel and live better" },
           { href: "/pages/teachers", label: "Teachers", sub: "Meet the team" },
           { href: "/pages/photo-gallery", label: "Gallery", sub: "Inside the studio" },
         ],

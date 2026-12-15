@@ -6,7 +6,7 @@ import { OFFER_URL } from "@/lib/site";
 
 /** Quick links in the frosted bar along the foot of the hero */
 const QUICK = [
-  { href: "/pages/classes", label: "Classes", sub: "5 approaches, all levels" },
+  { href: "/pages/classes", label: "Classes", sub: "4 approaches, all levels" },
   { href: "/pages/timetable", label: "Timetable", sub: "This week’s classes" },
   { href: OFFER_URL, label: "New students", sub: "30 days unlimited, $99" },
 ];
@@ -138,20 +138,17 @@ export function HeroSlider() {
           <h1 id="home-title" key={`h-${cycle}`}>
             <span className="home-hero__line">
               <span>
-                <em>Move</em> Better.
+                <em>Yoga.</em> Strength.
               </span>
             </span>{" "}
             <span className="home-hero__line">
               <span>
-                Feel <em>Stronger.</em>
+                Mobility. <em>Wellbeing.</em>
               </span>
             </span>
           </h1>
           <p className="home-hero__tagline" key={`t-${cycle}`}>
-            Yoga. Strength. Mobility. Wellbeing.
-          </p>
-          <p className="home-hero__sub" key={`s-${cycle}`}>
-            <span>One studio. 5 approaches.</span> <span>More ways to move better.</span>
+            One studio. 4 approaches.
           </p>
           <div className="home-hero__actions">
             <Link className="btn btn--light" href="/pages/timetable">

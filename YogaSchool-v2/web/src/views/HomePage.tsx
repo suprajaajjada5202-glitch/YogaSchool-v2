@@ -21,7 +21,7 @@ const WHY = [
   {
     icon: "M9 8a3 3 0 1 0 0 .01M3 20a6 6 0 0 1 12 0M17 11a2.5 2.5 0 1 0 0-.01M15.5 20a4.5 4.5 0 0 1 5.5-4.4",
     title: "Experienced Teachers",
-    text: "Every teacher is trained exclusively by world-renowned Master Teachers Nicky Knoff and James Bryan.",
+    text: "Our Knoff teachers are trained exclusively by world-renowned Master Teachers Nicky Knoff and James Bryan.",
   },
   {
     icon: "M12 20s-7.5-4.6-9.2-9.3C1.7 7.6 3.6 4.5 6.8 4.5c2 0 3.5 1.1 5.2 3 1.7-1.9 3.2-3 5.2-3 3.2 0 5.1 3.1 4 6.2C19.5 15.4 12 20 12 20Z",
