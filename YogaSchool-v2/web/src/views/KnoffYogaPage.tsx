@@ -117,7 +117,7 @@ export default function KnoffYogaPage() {
                   decoding="async"
                   src="/images/gallery/2026/yoga-2299-crop.jpg"
                   alt="A teacher guiding a student's arm in a side stretch"
-                  width="572"
+                  width="714"
                   height="1000"
                   loading="lazy"
                 />

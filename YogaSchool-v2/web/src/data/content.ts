@@ -244,7 +244,7 @@ export const gallery: GalleryPhoto[] = [
   {
     src: "/images/gallery/2026/yoga-2299-crop.jpg",
     alt: "A teacher guiding a student's arm in a side stretch",
-    width: 572,
+    width: 714,
     height: 1000,
     full: "/images/gallery/2026/full/yoga-2299-crop.jpg",
   },
