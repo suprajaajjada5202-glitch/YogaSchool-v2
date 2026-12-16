@@ -57,10 +57,10 @@ export default function ContactPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/kneeling-class.jpg"
-                alt="Students kneeling on their mats, facing the front of the studio"
-                width="800"
-                height="300"
+                src="/images/gallery/2026/full/yoga-2300.jpg"
+                alt="A class in triangle pose in The Yoga School studio in Edge Hill"
+                width="2000"
+                height="1075"
               />
             </div>{" "}
             <p className="arch__badge">

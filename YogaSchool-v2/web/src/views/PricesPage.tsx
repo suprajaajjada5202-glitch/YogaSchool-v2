@@ -68,10 +68,10 @@ export default async function PricesPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/childs-pose.jpg"
-                alt="A teacher gently adjusting a student resting in child's pose"
-                width="960"
-                height="360"
+                src="/images/gallery/2026/full/yoga-2191.jpg"
+                alt="A class in downward dog with a teacher walking between the mats"
+                width="2000"
+                height="1374"
               />
             </div>{" "}
             <p className="arch__badge">
@@ -105,10 +105,10 @@ export default async function PricesPage() {
               <div className="promo__photo">
                 <img
                   decoding="async"
-                  src="/images/gallery/DSC00131.jpg"
-                  alt="A mixed class of students in warrior and triangle poses"
+                  src="/images/gallery/2026/strength-2318.jpg"
+                  alt="A mixed class working through a floor sequence on their mats"
                   width="1000"
-                  height="563"
+                  height="528"
                   loading="lazy"
                 />
                 <p className="offer__badge" aria-label="30 days for $99">

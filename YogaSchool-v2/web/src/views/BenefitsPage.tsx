@@ -63,10 +63,10 @@ export default function BenefitsPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/headers/benefits-class.jpg"
-                alt="Students in chair pose with arms raised"
-                width="1600"
-                height="1067"
+                src="/images/gallery/2026/full/yoga-2302.jpg"
+                alt="Students stretching into side bends during a class at The Yoga School"
+                width="2000"
+                height="1354"
               />
             </div>{" "}
             <p className="arch__badge">

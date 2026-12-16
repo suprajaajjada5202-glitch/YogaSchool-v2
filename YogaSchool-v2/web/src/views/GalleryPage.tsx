@@ -49,10 +49,10 @@ export default function GalleryPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/arms-overhead.jpg"
-                alt="Students stretching their arms overhead"
-                width="960"
-                height="360"
+                src="/images/gallery/2026/full/yoga-a2240.jpg"
+                alt="Students practising headstands and handstands in front of the studio logo"
+                width="2000"
+                height="1318"
               />
             </div>{" "}
             <p className="arch__badge">

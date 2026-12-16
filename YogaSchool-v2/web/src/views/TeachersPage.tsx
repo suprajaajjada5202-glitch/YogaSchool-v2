@@ -60,10 +60,10 @@ export default function TeachersPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/shoulder-stand.jpg"
-                alt="A full class in shoulder stand in The Yoga School studio"
-                width="960"
-                height="360"
+                src="/images/gallery/2026/full/yoga-2213.jpg"
+                alt="A teacher giving a hands-on adjustment to students resting on their mats"
+                width="2000"
+                height="1315"
               />
             </div>{" "}
             <p className="arch__badge">

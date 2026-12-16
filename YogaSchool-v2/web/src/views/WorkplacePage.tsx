@@ -57,10 +57,10 @@ export default function WorkplacePage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/gallery/DSC00128.jpg"
-                alt="A large group practising triangle pose together"
-                width="1000"
-                height="563"
+                src="/images/gallery/2026/full/chair-2280.jpg"
+                alt="Students stretching while seated on chairs"
+                width="2000"
+                height="1305"
               />
             </div>{" "}
             <p className="arch__badge">

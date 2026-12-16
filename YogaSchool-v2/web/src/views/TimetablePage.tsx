@@ -49,10 +49,10 @@ export default async function TimetablePage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/gallery/DSC00090edit.jpg"
-                alt="Students standing with arms raised in prayer overhead"
-                width="1000"
-                height="714"
+                src="/images/gallery/2026/full/mobility-2330.jpg"
+                alt="Students stretching on their mats across The Yoga School studio"
+                width="2000"
+                height="1237"
               />
             </div>{" "}
             <p className="arch__badge">

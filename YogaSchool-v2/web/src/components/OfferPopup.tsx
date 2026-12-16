@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useBodyLock } from "@/hooks/useBodyLock";
 import { LOGO, OFFER_URL } from "@/lib/site";
 
-const PHOTO = "/images/gallery/DSC00131.jpg";
+const PHOTO = "/images/gallery/2026/yoga-2203.jpg";
 const SEEN_KEY = "tys-offer-seen";
 const DELAY_MS = 1500;
 // The home page waits until its hero has built in, so the popup doesn't cover the entrance
@@ -77,7 +77,7 @@ export function OfferPopup() {
       {/* Studio photo, clear at the top, with a navy gradient rising from the bottom; the price sits in a circle in the
           bottom corner */}
       <div className="offer__price">
-        <img className="offer__price-bg" src={PHOTO} alt="" width={960} height={1200} aria-hidden="true" />
+        <img className="offer__price-bg" src={PHOTO} alt="" width={704} height={1000} aria-hidden="true" />
         <p className="offer__badge">
           <b>$99</b>
           <span>30 days</span>

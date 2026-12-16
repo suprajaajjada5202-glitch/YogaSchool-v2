@@ -62,10 +62,10 @@ export default function VideosPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/upward-dog.jpg"
-                alt="A full class in upward-facing dog"
-                width="960"
-                height="360"
+                src="/images/gallery/2026/full/yoga-2311.jpg"
+                alt="A student lying on her mat lifting her legs with a strap"
+                width="2000"
+                height="1260"
               />
             </div>{" "}
           </Reveal>{" "}

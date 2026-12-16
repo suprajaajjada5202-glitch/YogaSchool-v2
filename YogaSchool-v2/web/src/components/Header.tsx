@@ -204,10 +204,10 @@ export function Header() {
         <div className="menu__backdrop" onClick={closeMenu}></div>
         <figure className="menu__photo on-dark">
           <img
-            src="/images/gallery/DSC00180.jpg"
-            alt="Students balancing in tree pose at The Yoga School"
-            width={1000}
-            height={714}
+            src="/images/gallery/2026/yoga-a2529.jpg"
+            alt="A student in a standing split at The Yoga School"
+            width={719}
+            height={1000}
             loading="lazy"
             decoding="async"
           />

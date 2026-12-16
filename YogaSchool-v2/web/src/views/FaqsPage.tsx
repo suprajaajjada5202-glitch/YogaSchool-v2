@@ -48,10 +48,10 @@ export default function FaqsPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/empty-studio.jpg"
-                alt="The studio set up for class, with mats and blocks laid out in rows"
-                width="800"
-                height="300"
+                src="/images/gallery/2026/full/yoga-a2610.jpg"
+                alt="Students balancing in half moon pose in front of the studio logo"
+                width="2000"
+                height="1394"
               />
             </div>{" "}
             <p className="arch__badge">

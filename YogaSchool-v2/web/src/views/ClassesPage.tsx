@@ -93,10 +93,10 @@ export default async function ClassesPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/headers/childs-pose.jpg"
-                alt="A teacher gently adjusting a student resting in child's pose"
-                width="960"
-                height="360"
+                src="/images/gallery/2026/full/yoga-2286.jpg"
+                alt="Students in downward dog in front of The Yoga School logo"
+                width="2000"
+                height="1296"
               />
             </div>{" "}
             <p className="arch__badge">

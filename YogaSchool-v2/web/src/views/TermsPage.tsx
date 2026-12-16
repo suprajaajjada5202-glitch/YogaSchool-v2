@@ -63,7 +63,7 @@ export default function TermsPage() {
     <>
       <SimpleHero
         crumb="Terms & Conditions"
-        image={{ src: "/images/gallery/DSC00125.jpg", alt: "A class seated quietly on their mats", width: 1000, height: 563 }}
+        image={{ src: "/images/gallery/2026/full/yin-2340.jpg", alt: "A Yin Yoga class resting on their mats", width: 2000, height: 1138 }}
         eyebrow="Memberships"
         title={
           <>

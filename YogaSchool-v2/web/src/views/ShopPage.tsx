@@ -55,10 +55,10 @@ export default async function ShopPage() {
             {" "}
             <div className="arch__frame">
               <img loading="lazy"
-                src="/images/gallery/DSC00217.jpg"
-                alt="The studio with mats, blocks and props laid out"
-                width="1000"
-                height="563"
+                src="/images/gallery/2026/full/mobility-2343.jpg"
+                alt="Students balancing along a beam, with the studio shop counter behind"
+                width="2000"
+                height="1304"
               />
             </div>{" "}
             <p className="arch__badge">

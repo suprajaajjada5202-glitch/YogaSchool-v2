@@ -18,106 +18,35 @@ import type {
   Video,
 } from "@/lib/types";
 
-/** Home hero slideshow: the live site's home slider photos, in its order (its "30 for $99" text banner is left out, as
-    the offer has its own popup and top-bar link). To show a video on a slide, add video: "/videos/name.mp4" (file in
+/** Home hero slideshow: the client's own studio photos (WeTransfer, Dec 2026), one or more from each class folder (the
+    "30 for $99" offer has its own popup and top-bar link). To show a video on a slide, add video: "/videos/name.mp4" (file in
     public/videos/, muted and looping); the photo shows until it plays. */
 export const heroSlides: HeroSlide[] = [
-  { src: "/images/gallery/DSC00125.jpg", alt: "Students kneeling quietly on their mats", width: 1000, height: 563 },
-  { src: "/images/gallery/DSC00019edit.jpg", alt: "A teacher giving a student a hands-on adjustment", width: 1000, height: 563 },
-  { src: "/images/gallery/DSC00121.jpg", alt: "Students kneeling with hands in prayer position", width: 1000, height: 563 },
-  { src: "/images/gallery/DSC00115.jpg", alt: "A student in a forward fold", width: 1000, height: 563 },
-  { src: "/images/gallery/DSC00210.jpg", alt: "Students in triangle pose with arms reaching up", width: 1000, height: 563 },
-  {
-    src: "/images/headers/kneeling-class.jpg",
-    alt: "Students kneeling on their mats, facing the front of the studio",
-    width: 800,
-    height: 300,
-  },
-  { src: "/images/gallery/DSC00185.jpg", alt: "A class in warrior two pose", width: 1000, height: 563 },
-  {
-    src: "/images/gallery/hero_DSC00182.jpg",
-    alt: "A full class practising triangle pose in The Yoga School studio",
-    width: 1920,
-    height: 1080,
-    position: "55% 40%",
-  },
-  { src: "/images/gallery/DSC00181.jpg", alt: "A full class in triangle pose", width: 1000, height: 563 },
-  { src: "/images/gallery/DSC00131.jpg", alt: "Students in warrior and triangle poses", width: 1000, height: 563 },
+  { src: "/images/gallery/2026/full/yoga-2284.jpg", alt: "A full class reaching forward in chair pose in The Yoga School studio", width: 2000, height: 1334 },
+  { src: "/images/gallery/2026/full/yoga-a2115.jpg", alt: "A class in downward dog across The Yoga School studio", width: 2000, height: 1137 },
+  { src: "/images/gallery/2026/full/strength-2247.jpg", alt: "Strength students hanging from gymnastic rings in front of the studio logo", width: 2000, height: 1235 },
+  { src: "/images/gallery/2026/full/yin-2339.jpg", alt: "A Yin Yoga class resting on bolsters and blocks", width: 2000, height: 1223 },
+  { src: "/images/gallery/2026/full/mobility-2271.jpg", alt: "Mobility students stretching with dowels on their mats", width: 2000, height: 1285 },
+  { src: "/images/gallery/2026/full/chair-2279.jpg", alt: "A Chair Yoga class stretching on chairs and mats", width: 2000, height: 1033 },
+  { src: "/images/gallery/2026/full/yoga-2312.jpg", alt: "A student in bow pose in the studio", width: 2000, height: 1230 },
+  { src: "/images/gallery/2026/full/yoga-a2610.jpg", alt: "Students balancing in half moon pose in front of the studio logo", width: 2000, height: 1394 },
 ];
 
 export const moments: Img[] = [
-  {
-    src: "/images/gallery/DSC00179-2.jpg",
-    alt: "Students balancing in tree pose",
-    width: 2049,
-    height: 1464,
-  },
-  {
-    src: "/images/gallery/DSC00207.jpg",
-    alt: "A student in dolphin pose",
-    width: 2308,
-    height: 1299,
-  },
-  {
-    src: "/images/gallery/DSC00186.jpg",
-    alt: "Students in a wide-legged standing pose",
-    width: 1464,
-    height: 2049,
-  },
-  {
-    src: "/images/gallery/DSC00115.jpg",
-    alt: "A student in a forward fold",
-    width: 2308,
-    height: 1299,
-  },
-  {
-    src: "/images/gallery/DSC00203.jpg",
-    alt: "A student seated in front of the studio logo",
-    width: 1299,
-    height: 2308,
-  },
-  {
-    src: "/images/gallery/DSC00185.jpg",
-    alt: "A class in warrior two pose",
-    width: 2308,
-    height: 1299,
-  },
-  {
-    src: "/images/gallery/DSC00121-2.jpg",
-    alt: "A student kneeling in prayer position",
-    width: 1464,
-    height: 2049,
-  },
-  {
-    src: "/images/gallery/DSC00142.jpg",
-    alt: "Students in plank pose in front of the studio logo",
-    width: 2308,
-    height: 1299,
-  },
-  {
-    src: "/images/gallery/DSC00211.jpg",
-    alt: "An older student balancing with arms outstretched",
-    width: 1299,
-    height: 2308,
-  },
-  {
-    src: "/images/gallery/DSC00056edit.jpg",
-    alt: "Students in seated twists",
-    width: 2973,
-    height: 2124,
-  },
-  {
-    src: "/images/gallery/DSC00141.jpg",
-    alt: "A row of students in plank pose",
-    width: 1464,
-    height: 2049,
-  },
-  {
-    src: "/images/gallery/DSC00217.jpg",
-    alt: "The studio with mats and blocks laid out",
-    width: 2308,
-    height: 1299,
-  },
+  { src: "/images/gallery/2026/yoga-a2529.jpg", alt: "A student in a standing split", width: 719, height: 1000 },
+  { src: "/images/gallery/2026/yoga-2203.jpg", alt: "Students lifting their legs overhead", width: 704, height: 1000 },
+  { src: "/images/gallery/2026/yoga-2211.jpg", alt: "An older student in shoulder stand on a block", width: 755, height: 1000 },
+  { src: "/images/gallery/2026/yoga-2283.jpg", alt: "Students kneeling in prayer in front of the studio logo", width: 765, height: 1000 },
+  { src: "/images/gallery/2026/yoga-a3094.jpg", alt: "A teacher adjusting a student in a seated forward bend", width: 716, height: 1000 },
+  { src: "/images/gallery/2026/strength-2269.jpg", alt: "A Strength student lifting a dumbbell", width: 687, height: 1000 },
+  { src: "/images/gallery/2026/mobility-2347.jpg", alt: "Mobility students stretching with dowels between boxes", width: 754, height: 1000 },
+  { src: "/images/gallery/2026/yoga-2313.jpg", alt: "A student in bow pose in front of the studio logo", width: 838, height: 1000 },
+  { src: "/images/gallery/2026/yin-2336.jpg", alt: "A Yin Yoga student resting forward over a bolster", width: 1000, height: 640 },
+  { src: "/images/gallery/2026/strength-2243.jpg", alt: "A student pulling up on gymnastic rings", width: 1000, height: 690 },
+  { src: "/images/gallery/2026/yoga-2214.jpg", alt: "A teacher gently pressing a resting student's shoulders", width: 1000, height: 638 },
+  { src: "/images/gallery/2026/yoga-a3494.jpg", alt: "A student in wheel pose", width: 1000, height: 661 },
+  { src: "/images/gallery/2026/mobility-2235.jpg", alt: "Students in a deep side lunge in front of the studio logo", width: 1000, height: 738 },
+  { src: "/images/gallery/2026/chair-2278.jpg", alt: "Older students stretching on chairs", width: 1000, height: 653 },
 ];
 
 /* Gallery: the November 2026 class photos first (public/images/gallery/2026, "full" = 2000 px for the viewer),
@@ -1292,10 +1221,10 @@ export const classes: ClassItem[] = [
     ],
     tag: null,
     image: {
-      src: "/images/gallery/DSC00193.jpg",
-      alt: "A student kneeling quietly on a mat",
-      width: 1299,
-      height: 2308,
+      src: "/images/gallery/2026/yin-2337.jpg",
+      alt: "A Yin Yoga student resting on a bolster in a floor-based pose",
+      width: 1000,
+      height: 731,
     },
   },
   {
@@ -1309,10 +1238,10 @@ export const classes: ClassItem[] = [
     ],
     tag: null,
     image: {
-      src: "/images/gallery/DSC00203.jpg",
-      alt: "A student seated comfortably on a mat in the studio",
-      width: 1299,
-      height: 2308,
+      src: "/images/gallery/2026/chair-2282.jpg",
+      alt: "Chair Yoga students stretching while seated on chairs",
+      width: 1000,
+      height: 556,
     },
   },
   {
@@ -1327,10 +1256,10 @@ export const classes: ClassItem[] = [
     ],
     tag: "New",
     image: {
-      src: "/images/gallery/DSC00184.jpg",
-      alt: "A class standing in a wide-legged pose",
-      width: 2308,
-      height: 1299,
+      src: "/images/gallery/2026/strength-2255.jpg",
+      alt: "A Strength & Mobility class working with kettlebells on their mats",
+      width: 1000,
+      height: 667,
     },
   },
   {
@@ -1544,10 +1473,10 @@ export const testimonialChapters: TestimonialChapter[] = [
     title: "Living with less pain",
     intro: "An old spinal injury, arthritis, a sore neck, recovery from major surgery.",
     image: {
-      src: "/images/gallery/DSC00115.jpg",
-      alt: "A student in a forward fold with head resting on the mat",
+      src: "/images/gallery/2026/yin-2335.jpg",
+      alt: "Students resting with bolsters supporting their legs",
       width: 1000,
-      height: 563,
+      height: 586,
     },
     stories: [
       {
@@ -1589,10 +1518,10 @@ export const testimonialChapters: TestimonialChapter[] = [
     title: "A calmer mind",
     intro: "Years of insomnia, a toxic workplace, a bleak stretch of life.",
     image: {
-      src: "/images/gallery/DSC00200.jpg",
-      alt: "Students sitting cross-legged in meditation",
+      src: "/images/gallery/2026/yin-2342.jpg",
+      alt: "A teacher kneeling in meditation while students rest",
       width: 1000,
-      height: 563,
+      height: 704,
     },
     stories: [
       {
@@ -1626,10 +1555,10 @@ export const testimonialChapters: TestimonialChapter[] = [
     title: "Breathing fully",
     intro: "Lung capacity for a hill run, and breathing techniques for a birth.",
     image: {
-      src: "/images/gallery/DSC00090edit.jpg",
-      alt: "Students standing with arms raised in prayer overhead",
+      src: "/images/gallery/2026/yoga-2205.jpg",
+      alt: "A class lying in relaxation at the end of practice",
       width: 1000,
-      height: 714,
+      height: 667,
     },
     stories: [
       {
@@ -1663,10 +1592,10 @@ export const testimonialChapters: TestimonialChapter[] = [
     title: "Letters from teachers",
     intro: "Yoga teachers writing to Nicky and James Knoff.",
     image: {
-      src: "/images/gallery/DSC00019edit.jpg",
-      alt: "A teacher giving a student a hands-on adjustment",
-      width: 1000,
-      height: 563,
+      src: "/images/gallery/2026/yoga-a3094.jpg",
+      alt: "A teacher giving a student a hands-on adjustment in a seated forward bend",
+      width: 716,
+      height: 1000,
     },
     stories: [
       {
@@ -1870,10 +1799,10 @@ export const products: Product[] = [
     description: "Browse yoga props and equipment in our online shop.",
     priceLabel: "Online",
     image: {
-      src: "/images/gallery/DSC00140.jpg",
-      alt: "Yoga blocks and mats in use during class",
+      src: "/images/gallery/2026/yoga-2193.jpg",
+      alt: "A student in downward dog with yoga blocks and a mat",
       width: 1000,
-      height: 649,
+      height: 679,
     },
     ctaLabel: "Shop now",
     ctaUrl: "https://momence.com/The-Yoga-School/products/23652",

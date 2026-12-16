@@ -68,10 +68,10 @@ export default async function GiftVouchersPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/DSC00185.jpg"
-                alt="A full class in warrior pose"
-                width="1000"
-                height="563"
+                src="/images/gallery/2026/full/yin-2331.jpg"
+                alt="A relaxed Yin Yoga class with a teacher guiding"
+                width="2000"
+                height="1044"
               />
             </div>{" "}
             <p className="arch__badge">

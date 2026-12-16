@@ -62,10 +62,10 @@ export default function AboutPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/headers/about-community.jpg"
-                alt="Two students kneeling in front of The Yoga School logo"
-                width="1600"
-                height="1146"
+                src="/images/gallery/2026/full/yoga-2299.jpg"
+                alt="A teacher adjusting students in a side stretch at The Yoga School"
+                width="2000"
+                height="1378"
               />
             </div>{" "}
             <p className="arch__badge">
@@ -209,20 +209,20 @@ export default function AboutPage() {
             <div className="main">
               <img
                 decoding="async"
-                src="/images/gallery/DSC00217.jpg"
-                alt="The studio with mats and blocks laid out"
+                src="/images/gallery/2026/yoga-a2625.jpg"
+                alt="Students moving through the studio, with the shop shelves behind"
                 width="1000"
-                height="563"
+                height="572"
                 loading="lazy"
               />
             </div>{" "}
             <div className="float">
               <img
                 decoding="async"
-                src="/images/gallery/DSC00141.jpg"
-                alt="A row of students holding plank pose"
-                width="714"
-                height="1000"
+                src="/images/gallery/2026/yoga-2200.jpg"
+                alt="Students moving through plank and downward dog"
+                width="1000"
+                height="644"
                 loading="lazy"
               />
             </div>{" "}

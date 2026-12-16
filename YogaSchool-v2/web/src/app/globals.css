@@ -5053,7 +5053,7 @@ body::after {
   min-height: 420px;
   margin-top: calc(var(--nav-h) + 24px);
   padding: 140px 0 var(--s-5);
-  background: var(--c-primary-950) url("/images/gallery/hero_DSC00200.jpg") 50% 70% / cover no-repeat;
+  background: var(--c-primary-950) url("/images/gallery/2026/full/yoga-a2115.jpg") 50% 50% / cover no-repeat;
   color: rgba(255, 255, 255, 0.88);
 }
 /* The first section under a page hero starts the same distance below it on every page */
@@ -5934,7 +5934,7 @@ main > section {
   overflow: hidden;
   margin-top: calc(var(--nav-h) + 24px);
   padding: var(--s-8) 0 var(--s-6);
-  background: var(--c-primary-950) url("/images/gallery/DSC00119.jpg") 50% 50% / cover no-repeat;
+  background: var(--c-primary-950) url("/images/gallery/2026/full/yin-2333.jpg") 50% 50% / cover no-repeat;
   color: rgba(255, 255, 255, 0.82);
 }
 .voices-hero::before {
@@ -9212,7 +9212,7 @@ body:has(#book) .info-card .feature__icon svg {
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url("/images/gallery/DSC00119.jpg") 50% 50% / cover no-repeat;
+  background: url("/images/gallery/2026/full/yin-2333.jpg") 50% 50% / cover no-repeat;
 }
 /* Story links: an arrow that slides on hover, and a small lift */
 .voices-index a {

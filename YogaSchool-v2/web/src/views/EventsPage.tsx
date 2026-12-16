@@ -52,10 +52,10 @@ export default async function EventsPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/headers/empty-studio.jpg"
-                alt="The studio set up for class, with mats and blocks laid out in rows"
-                width="800"
-                height="300"
+                src="/images/gallery/2026/full/yin-2332.jpg"
+                alt="A class resting on bolsters in The Yoga School studio"
+                width="2000"
+                height="1219"
               />
             </div>{" "}
             <p className="arch__badge">

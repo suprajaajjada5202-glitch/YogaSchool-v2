@@ -63,10 +63,10 @@ export default function KnoffYogaPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/headers/knoff-adjustment.jpg"
-                alt="A teacher adjusting a student in downward dog"
-                width="1600"
-                height="1075"
+                src="/images/gallery/2026/full/yoga-2287.jpg"
+                alt="A teacher adjusting a student in downward dog in front of The Yoga School logo"
+                width="2000"
+                height="1344"
               />
             </div>{" "}
             <p className="arch__badge">
@@ -158,10 +158,10 @@ export default function KnoffYogaPage() {
               <div className="arch__frame">
                 <img
                   decoding="async"
-                  src="/images/gallery/DSC00200.jpg"
-                  alt="Students sitting cross-legged in meditation"
+                  src="/images/gallery/2026/yin-2341.jpg"
+                  alt="A teacher kneeling in meditation at the front of the class"
                   width="1000"
-                  height="563"
+                  height="641"
                   loading="lazy"
                 />
               </div>{" "}

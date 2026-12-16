@@ -35,10 +35,10 @@ export default function NewStudentPage() {
         className="page-hero--motion"
         crumb="New Student Registration"
         image={{
-          src: "/images/gallery/DSC00112.jpg",
+          src: "/images/gallery/2026/full/yoga-2188.jpg",
           alt: "Students kneeling on their mats at the start of a class",
-          width: 1000,
-          height: 563,
+          width: 2000,
+          height: 1127,
         }}
         eyebrow="New students"
         title={
