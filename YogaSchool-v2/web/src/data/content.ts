@@ -1362,7 +1362,7 @@ export const modalities: Modality[] = [
     name: "Knoff Yoga",
     blurb: "Experience, alignment and flexibility.",
     classMatch: null,
-    image: { src: "/images/modalities/knoff-yoga.jpg", alt: "A teacher adjusting a student in triangle pose", width: 600, height: 630 },
+    image: { src: "/images/modalities/knoff-yoga.jpg", alt: "A Knoff Yoga teacher adjusting a student in downward dog at The Yoga School", width: 600, height: 630 },
   },
   {
     name: "General Yoga",
@@ -1374,25 +1374,25 @@ export const modalities: Modality[] = [
     name: "Yin Yoga",
     blurb: "Slow down, release and restore.",
     classMatch: /\byin\b/i,
-    image: { src: "/images/modalities/yin-yoga.jpg", alt: "A student resting forward over a bolster", width: 600, height: 630 },
+    image: { src: "/images/modalities/yin-yoga.jpg", alt: "A Yin Yoga student resting in a floor-based pose at The Yoga School", width: 600, height: 630 },
   },
   {
     name: "Chair Yoga",
     blurb: "Gentle, accessible movement.",
     classMatch: /chair/i,
-    image: { src: "/images/modalities/chair-yoga.jpg", alt: "Students doing a seated side stretch on chairs", width: 600, height: 630 },
+    image: { src: "/images/modalities/chair-yoga.jpg", alt: "Chair Yoga students stretching while seated on chairs at The Yoga School", width: 600, height: 630 },
   },
   {
     name: "Strength",
     blurb: "Build real, usable strength.",
     classMatch: /strength/i,
-    image: { src: "/images/modalities/strength.jpg", alt: "Students in plank pose with yoga blocks", width: 600, height: 630 },
+    image: { src: "/images/modalities/strength.jpg", alt: "A Strength class student lifting a dumbbell at The Yoga School", width: 600, height: 630 },
   },
   {
     name: "Mobility",
     blurb: "Move more freely and comfortably.",
     classMatch: /mobility/i,
-    image: { src: "/images/modalities/mobility.jpg", alt: "A student in a low lunge with hands on blocks", width: 600, height: 630 },
+    image: { src: "/images/modalities/mobility.jpg", alt: "Mobility class students in a deep side lunge at The Yoga School", width: 600, height: 630 },
   },
 ];
 
