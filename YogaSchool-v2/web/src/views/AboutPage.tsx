@@ -10,7 +10,7 @@ export default function AboutPage() {
   return (
     <>
       {" "}
-      <section className="page-hero">
+      <section className="page-hero page-hero--portrait">
         {" "}
         <svg className="blob blob--a" viewBox="0 0 500 500" aria-hidden="true">
           <path
@@ -62,10 +62,10 @@ export default function AboutPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2198.jpg"
-                alt="A class of all ages in triangle pose at The Yoga School"
-                width="2000"
-                height="1335"
+                src="/images/gallery/2026/full/yoga-2299-crop.jpg"
+                alt="A teacher guiding a student's arm in a side stretch at The Yoga School"
+                width="1086"
+                height="1899"
               />
             </div>{" "}
             <p className="arch__badge">

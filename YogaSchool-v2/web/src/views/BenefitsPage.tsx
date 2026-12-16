@@ -7,7 +7,7 @@ export default function BenefitsPage() {
   return (
     <>
       {" "}
-      <section className="page-hero">
+      <section className="page-hero page-hero--portrait">
         {" "}
         <svg className="blob blob--a" viewBox="0 0 500 500" aria-hidden="true">
           <path
@@ -63,10 +63,10 @@ export default function BenefitsPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2284.jpg"
-                alt="A full class reaching forward in chair pose at The Yoga School"
-                width="2000"
-                height="1334"
+                src="/images/gallery/2026/full/yoga-2302-crop.jpg"
+                alt="A teacher adjusting a student in an extended side stretch at The Yoga School"
+                width="1232"
+                height="2000"
               />
             </div>{" "}
             <p className="arch__badge">
