@@ -62,10 +62,10 @@ export default function AboutPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2299.jpg"
-                alt="A teacher adjusting students in a side stretch at The Yoga School"
+                src="/images/gallery/2026/full/yoga-2198.jpg"
+                alt="A class of all ages in triangle pose at The Yoga School"
                 width="2000"
-                height="1378"
+                height="1335"
               />
             </div>{" "}
             <p className="arch__badge">

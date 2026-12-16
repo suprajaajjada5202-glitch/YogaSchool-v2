@@ -115,10 +115,10 @@ export default function KnoffYogaPage() {
               <div className="arch__frame">
                 <img
                   decoding="async"
-                  src="/images/gallery/2026/yoga-2299.jpg"
-                  alt="Students in triangle pose while a teacher adjusts"
-                  width="1000"
-                  height="689"
+                  src="/images/gallery/2026/yoga-2299-crop.jpg"
+                  alt="A teacher guiding a student's arm in a side stretch"
+                  width="572"
+                  height="1000"
                   loading="lazy"
                 />
               </div>{" "}
