@@ -5942,7 +5942,7 @@ main > section {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(0deg, rgba(7, 18, 36, 0.94) 0%, rgba(7, 18, 36, 0.8) 55%, rgba(7, 18, 36, 0.55) 100%);
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.75) 55%, rgba(0, 0, 0, 0.5) 100%);
 }
 @media (min-width: 768px) {
   .voices-hero {
@@ -5950,7 +5950,7 @@ main > section {
     padding: var(--s-10) 0 var(--s-8);
   }
   .voices-hero::before {
-    background: linear-gradient(90deg, rgba(7, 18, 36, 0.92) 0%, rgba(7, 18, 36, 0.78) 50%, rgba(7, 18, 36, 0.45) 100%);
+    background: linear-gradient(90deg, #000000bf 40%, rgba(0, 0, 0, 0.4) 100%);
   }
 }
 .voices-hero .crumbs,
@@ -5984,15 +5984,6 @@ main > section {
   letter-spacing: -0.025em;
   color: var(--c-white);
   text-wrap: balance;
-}
-.voices-hero__mark {
-  color: var(--c-accent);
-}
-@media (min-width: 768px) {
-  /* hang the opening quote mark in the margin */
-  .voices-hero__quote p {
-    text-indent: -0.38em;
-  }
 }
 .voices-hero__quote figcaption {
   font-size: var(--fs-base);
@@ -6179,6 +6170,13 @@ main > section {
   .arch.chapter__photo {
     display: none;
   }
+}
+/* The teacher sits left of centre and near the top: keep their head under the top of the arch (no scroll zoom or
+   drift on this photo, which would push it out of the frame) */
+#calmer-mind .chapter__photo img {
+  object-position: 27% 50%;
+  scale: 1;
+  translate: none;
 }
 .chapter__stories {
   max-width: 720px;
@@ -9376,10 +9374,6 @@ body:has(#book) .info-card .feature__icon svg {
   .voices-hero__word {
     animation: voicesWord 0.8s calc(0.45s + var(--w, 0) * 0.07s) var(--ease-out) both;
   }
-  .voices-hero__mark {
-    display: inline-block;
-    animation: voicesMark 0.9s 0.3s var(--ease-out) both;
-  }
   .voices-index li {
     animation: heroUp 0.8s 0.55s var(--ease-out) both;
   }
@@ -9412,17 +9406,6 @@ body:has(#book) .info-card .feature__icon svg {
     filter: none;
   }
 }
-@keyframes voicesMark {
-  from {
-    opacity: 0;
-    transform: scale(0.3) rotate(-25deg);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
 /* Cards: as each one scrolls up, its bar grows down the edge, its quote mark turns in and its badge pops */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {

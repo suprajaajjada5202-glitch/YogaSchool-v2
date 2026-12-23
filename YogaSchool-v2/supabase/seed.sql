@@ -581,7 +581,7 @@ The Yoga School is located at the Piccones Shopping Village on Pease St.  Join 
 
 Written by James E. Bryan E.R.Y.T. 500 (Program Director)
 
-Bookingscan be made online www.theyogaschool.com.au or by calling Program Manager, James E. Bryan on 0415 362 534.', 'https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/bw-gallery/IMG_8242/IMG_8242_gallery.jpg', '2014-03-23T05:02:36+10:00')
+Bookingscan be made online www.theyogaschool.com.au or by calling Program Manager, James E. Bryan on 0415 362 534.', '/images/gallery/2026/full/yoga-a2115.jpg', '2014-03-23T05:02:36+10:00')
 on conflict (slug) do update set title = excluded.title, author = excluded.author, excerpt = excluded.excerpt, body = excluded.body,
   image_url = excluded.image_url, published_at = excluded.published_at;
 

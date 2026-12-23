@@ -73,8 +73,7 @@ export default function TestimonialsPage() {
             <blockquote>
               {/* Words fill in one after another (--w: each word's place) */}
               <p>
-                <span className="voices-hero__mark">“</span>
-                {`${cecelia.highlight}”`.split(" ").map((w, i, all) => (
+                {cecelia.highlight?.split(" ").map((w, i, all) => (
                   <span className="voices-hero__word" style={{ "--w": i } as CSSProperties} key={i}>
                     {w}
                     {i < all.length - 1 ? " " : ""}
