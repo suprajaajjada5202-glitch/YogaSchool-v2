@@ -5674,6 +5674,12 @@ body::after {
   gap: 12px;
   margin-top: var(--s-3);
 }
+/* A class photo shown whole (ClassItem.showWhole): the frame has the photo's shape, set inline, and the photo is
+   not enlarged for the scroll drift, so no edge is trimmed */
+.arch__frame--whole[data-cm-par] img {
+  scale: 1;
+  translate: 0 0;
+}
 .row--compact .arch__frame {
   aspect-ratio: 4 / 5;
 }

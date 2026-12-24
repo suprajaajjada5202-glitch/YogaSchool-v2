@@ -27,7 +27,10 @@ export function ClassRows({ classes, modalities = [] }: { classes: ClassItem[]; 
         <Reveal as="article" className="row" id={`class-${c.slug}`} key={c.slug}>
           <div className="row__media">
             <div className="arch">
-              <div className="arch__frame">
+              <div
+                className={c.showWhole && c.image ? "arch__frame arch__frame--whole" : "arch__frame"}
+                style={c.showWhole && c.image ? { aspectRatio: `${c.image.width} / ${c.image.height}` } : undefined}
+              >
                 {c.image && (
                   <img
                     decoding="async"

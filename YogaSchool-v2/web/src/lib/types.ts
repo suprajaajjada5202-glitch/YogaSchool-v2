@@ -15,6 +15,8 @@ export type ClassItem = {
   description: string[];
   tag: string | null;
   image: Img | null;
+  /** Show the whole photo: the arch takes the photo's own shape instead of cropping it (tall photos) */
+  showWhole?: boolean;
 };
 
 /** A home page "Our classes" card. classMatch finds its class on /pages/classes by name (null: the page itself). */

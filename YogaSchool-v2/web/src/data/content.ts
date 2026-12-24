@@ -1227,6 +1227,8 @@ export const classes: ClassItem[] = [
       width: 589,
       height: 1000,
     },
+    // Client, 24 Dec 2026: the photo was cut at the top and bottom; show it whole
+    showWhole: true,
   },
   {
     slug: "general",
@@ -1314,6 +1316,8 @@ export const classes: ClassItem[] = [
       width: 685,
       height: 1000,
     },
+    // Client, 24 Dec 2026: show the whole photo (head and block were cut)
+    showWhole: true,
   },
 ];
 
