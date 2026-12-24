@@ -138,17 +138,18 @@ export function HeroSlider() {
           <h1 id="home-title" key={`h-${cycle}`}>
             <span className="home-hero__line">
               <span>
-                <em>Yoga.</em> Strength.
+                <em>Move</em> Better.
               </span>
             </span>{" "}
             <span className="home-hero__line">
               <span>
-                Mobility. <em>Wellbeing.</em>
+                Feel <em>Stronger.</em>
               </span>
             </span>
           </h1>
+          {/* Client, 23 Dec 2026: both lines sit under the heading */}
           <p className="home-hero__tagline" key={`t-${cycle}`}>
-            One studio. 4 approaches.
+            <span>Yoga. Strength. Mobility. Wellbeing.</span> <span>One Studio. 4 Approaches.</span>
           </p>
           <div className="home-hero__actions">
             <Link className="btn btn--light" href="/pages/timetable">

@@ -1042,12 +1042,55 @@ export const teachers: Teacher[] = [
       "Tomoko first began practising yoga in Japan when she was 17 years old. When she moved to Australia she began training under Nicky Knoff and James Bryan at the Cairns Ashtanga Yoga School in 1997. She completed her first teacher training course with Nicky in 2006. Over the last 15 years she has completed all 9 levels of teacher training including: Discovery, Foundation, Intermediate, Advanced and Master levels as well as specialist yoga disciplines, including Chair yoga, Pregnancy yoga and Holistic yoga A&B.",
     ],
   },
+  /* New teachers: photos and bios from the client (Website Content Update, 23 Dec 2026) */
+  {
+    slug: "janetoxley",
+    name: "Janet Oxley",
+    role: "Yoga Teacher",
+    spec: "Knoff Discovery & Chair Yoga teacher training",
+    photo: {
+      src: "/images/teachers/janet-oxley.jpg",
+      alt: "Portrait of Janet Oxley",
+      width: 800,
+      height: 1000,
+    },
+    bio: [
+      "Janet's yoga journey began in 2008 after reading The Heart of Yoga, drawn to its focus on connecting body and mind. She completed her first teacher training in 2009 and has maintained a daily practice ever since. After moving to Cairns in 2019, Janet began attending classes and workshops at The Yoga School and practising within the Knoff Yoga system. In 2023, she completed Discovery Yoga and Chair Yoga teacher training with Nicky Knoff. Janet is a lifelong student of both life and yoga, and hopes to share a practice that encourages greater awareness and connection, both on and off the mat.",
+    ],
+  },
+  {
+    slug: "donalducie",
+    name: "Donal Ducie",
+    role: "Yoga Teacher",
+    spec: "Hatha yoga & meditation",
+    photo: {
+      src: "/images/teachers/donal-ducie.jpg",
+      alt: "Portrait of Donal Ducie",
+      width: 800,
+      height: 1000,
+    },
+    bio: [
+      "Many years ago, Donal discovered Hatha Yoga Sydney and began practising and training under Ondine Savage at the Redfern Yoga Room. This marked the beginning of Donal’s journey to embed yoga into everyday life, leading to a deep meditation practice and opportunities to study and train with teachers across the globe. Donal’s practice continues beyond the mat as he seeks to integrate all eight limbs of yoga into daily life. Since moving to Cairns, Donal has found a home at The Yoga School, where he continues to practise, study and train under the guidance of dedicated and experienced teachers, all trained in Knoff Yoga and across the broader traditions and practices of yoga.",
+    ],
+  },
+  {
+    slug: "saradurwardbrown",
+    name: "Sara Durward Brown",
+    role: "Yin Yoga Teacher (substitute)",
+    spec: "Qualified yoga instructor since 2021",
+    photo: {
+      src: "/images/teachers/sara-durward-brown.jpg",
+      alt: "Portrait of Sara Durward Brown",
+      width: 800,
+      height: 1000,
+    },
+    bio: [
+      "After qualifying as a yoga instructor in 2021, Sara brings a warm, grounded presence to her role as a substitute Yin yoga teacher at The Yoga School. With a background as a climbing arborist and qualified fitness instructor, she has long valued movement as an essential part of healthy, balanced living. Through her yoga journey, Sara has deepened not only her connection to body and mind, but also her intuitive awareness—guiding her path to becoming a professional psychic medium. She is passionate about creating space for others to step out of the busyness of the mind and reconnect with their own inner wisdom. In her Yin classes, Sara gently invites students to slow down, soften, and turn inward—supporting both physical ease and a deeper sense of trust, presence, and intuitive connection.",
+    ],
+  },
   /* New teachers (client edits Dec 2026, point 29). PLACEHOLDER profiles: the client is sending photos, titles and bios.
      To finish one: replace /images/teachers/<slug>.jpg with the real portrait (fix width/height), then role, spec and bio. */
   ...[
-    ["janetoxley", "Janet Oxley", "janet-oxley"],
-    ["donalducie", "Donal Ducie", "donal-ducie"],
-    ["saradurwardbrown", "Sara Durward Brown", "sara-durward-brown"],
     ["lindsaywelch", "Lindsay Welch", "lindsay-welch"],
     ["bronwynmasters", "Bronwyn Masters", "bronwyn-masters"],
   ].map(
@@ -1127,10 +1170,10 @@ export const classes: ClassItem[] = [
     ],
     tag: "Start here",
     image: {
-      src: "/images/gallery/2026/yoga-2188.jpg",
-      alt: "Students kneeling on their mats at the start of class",
+      src: "/images/gallery/2026/yoga-2191.jpg",
+      alt: "A Knoff Level 1 class in downward dog with blocks at the top of their mats",
       width: 1000,
-      height: 564,
+      height: 687,
     },
   },
   {
@@ -1161,10 +1204,10 @@ export const classes: ClassItem[] = [
     ],
     tag: null,
     image: {
-      src: "/images/gallery/2026/yoga-2293.jpg",
-      alt: "A student in headstand lowering her legs",
+      src: "/images/gallery/2026/yoga-a2240.jpg",
+      alt: "Two students in headstand and forearm balance beneath The Yoga School logo",
       width: 1000,
-      height: 780,
+      height: 659,
     },
   },
   {
@@ -1179,10 +1222,10 @@ export const classes: ClassItem[] = [
     ],
     tag: "Everyone welcome",
     image: {
-      src: "/images/gallery/2026/yoga-a2115.jpg",
-      alt: "A class in downward dog across the studio",
-      width: 1000,
-      height: 568,
+      src: "/images/gallery/2026/yoga-2302-crop.jpg",
+      alt: "A teacher adjusting a student in an extended side stretch",
+      width: 589,
+      height: 1000,
     },
   },
   {
@@ -1266,9 +1309,9 @@ export const classes: ClassItem[] = [
     ],
     tag: "One-on-one",
     image: {
-      src: "/images/gallery/2026/yoga-a3622-2.jpg",
-      alt: "A teacher talking with a student, both seated on their mats",
-      width: 717,
+      src: "/images/gallery/2026/yoga-2297.jpg",
+      alt: "A teacher giving a student a hands-on adjustment in child's pose",
+      width: 685,
       height: 1000,
     },
   },

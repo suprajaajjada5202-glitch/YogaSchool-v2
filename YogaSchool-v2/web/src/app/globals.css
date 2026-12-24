@@ -513,6 +513,35 @@ button {
   color: var(--c-secondary);
 }
 
+/* Benefits of practice: "With regular practice, you may experience:" list under the intro text, two columns on
+   wider screens */
+.benefits-list {
+  margin-top: var(--s-5);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--c-line, rgba(0, 0, 0, 0.1));
+}
+.benefits-list h2 {
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2.125rem);
+  margin-bottom: var(--s-3);
+}
+.benefits-list .ticks {
+  margin: 0;
+  gap: 14px 40px;
+  font-size: 1.0625rem;
+}
+/* Two columns that read down the first, then the second, so the client's order is kept */
+@media (min-width: 760px) {
+  .benefits-list .ticks {
+    display: block;
+    columns: 2;
+    column-gap: 40px;
+  }
+  .benefits-list .ticks li {
+    break-inside: avoid;
+    margin-bottom: 14px;
+  }
+}
+
 /* =====================================================================
        SCROLL PROGRESS + FLOATING ISLAND NAV
        ===================================================================== */
@@ -7154,7 +7183,7 @@ section.home-hero.on-dark {
 .home-hero__text {
   max-width: 860px;
 }
-/* Headline: "Yoga. Strength. / Mobility. Wellbeing." (client wording, Dec 2026), sized so each half fits one line */
+/* Headline: "Move Better. / Feel Stronger." (client, 23 Dec 2026), sized so each half fits one line */
 .home-hero h1 {
   font-family: var(--f-body);
   font-size: clamp(2.5rem, 1.2rem + 3.8vw, 4.75rem);
@@ -7177,6 +7206,13 @@ section.home-hero.on-dark {
   font-weight: 500;
   letter-spacing: -0.01em;
   margin: 0;
+}
+/* "Yoga. Strength. Mobility. Wellbeing." over "One Studio. 4 Approaches." */
+.home-hero__tagline span {
+  display: block;
+}
+.home-hero__tagline span + span {
+  margin-top: 0.2em;
 }
 /* Short blue rule between the tagline and the buttons below it */
 .home-hero__tagline::after {

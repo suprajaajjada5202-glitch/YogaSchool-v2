@@ -3,6 +3,21 @@ import { Reveal } from "@/components/Reveal";
 import Link from "next/link";
 import { OFFER_URL } from "@/lib/site";
 
+/** Client list, 23 Dec 2026 (in their order) */
+const BENEFITS = [
+  "Improved strength, flexibility and balance",
+  "Better posture, mobility and coordination",
+  "Reduced muscle tension, stiffness and everyday aches and pains",
+  "Better sleep and improved energy levels",
+  "Reduced stress and greater relaxation",
+  "Improved mood and emotional wellbeing",
+  "Greater concentration, mental clarity and focus",
+  "Increased confidence and self-awareness",
+  "Better connection with yourself and others",
+  "Greater resilience in both body and mind",
+  "More ease and confidence in everyday activities",
+];
+
 export default function BenefitsPage() {
   return (
     <>
@@ -63,10 +78,10 @@ export default function BenefitsPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2284.jpg"
-                alt="A full class reaching forward in chair pose at The Yoga School"
+                src="/images/gallery/2026/full/yoga-2207.jpg"
+                alt="A class lying face down with arms reaching back in a backbend at The Yoga School"
                 width="2000"
-                height="1334"
+                height="1234"
               />
             </div>{" "}
             <p className="arch__badge">
@@ -115,6 +130,20 @@ export default function BenefitsPage() {
               </div>{" "}
             </Reveal>{" "}
           </div>{" "}
+          {/* Client, 23 Dec 2026: list added underneath the text above */}
+          <Reveal className="benefits-list">
+            <h2 id="benefits-list-title">With regular practice, you may experience:</h2>
+            <ul className="ticks" aria-labelledby="benefits-list-title">
+              {BENEFITS.map((b) => (
+                <li key={b}>
+                  <svg aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg>
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
         </div>{" "}
       </section>{" "}
     </>
