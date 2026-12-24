@@ -5632,6 +5632,10 @@ body::after {
   .row:nth-child(even) > .row__media {
     order: 2;
   }
+  /* Client, 24 Dec 2026: text centred beside a taller photo (e.g. Private Sessions), not left at the top */
+  .row > :not(.row__media) {
+    align-self: center;
+  }
   .row__media {
     position: sticky;
     top: 110px;
