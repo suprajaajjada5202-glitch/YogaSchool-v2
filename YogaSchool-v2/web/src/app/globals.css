@@ -5181,8 +5181,48 @@ body::after {
   box-shadow: none;
   background: var(--c-primary-950);
 }
+.page-hero .arch__frame picture {
+  display: contents;
+}
 .page-hero .arch__frame img {
   object-position: 50% 40%;
+}
+/* Desktop banners are a wide strip, so each photo is trimmed top and bottom. This picks, per photo, which part
+   stays in view so heads are not cut (0% keeps the top, 100% the bottom). New banner photo: add a line here. */
+@media (min-width: 768px) {
+  .page-hero .arch__frame img[src$="/yoga-2311.jpg"] {
+    object-position: 100% 50%;
+  }
+  .page-hero .arch__frame img[src$="/yoga-2191.jpg"] {
+    object-position: 50% 12%;
+  }
+  .page-hero .arch__frame img[src$="/yoga-2213.jpg"] {
+    object-position: 50% 12%;
+  }
+  .page-hero .arch__frame img[src$="/yoga-a3070.jpg"] {
+    object-position: 50% 15%;
+  }
+  .page-hero .arch__frame img[src$="/chair-2280.jpg"] {
+    object-position: 50% 4%;
+  }
+  .page-hero .arch__frame img[src$="/mobility-2343.jpg"] {
+    object-position: 50% 18%;
+  }
+  .page-hero .arch__frame img[src$="/yoga-a2240.jpg"] {
+    object-position: 50% 85%;
+  }
+  .page-hero .arch__frame img[src$="/yin-2340.jpg"] {
+    object-position: 50% 8%;
+  }
+  .page-hero .arch__frame img[src$="/yoga-2206.jpg"] {
+    object-position: 50% 80%;
+  }
+  .page-hero .arch__frame img[src$="/yoga-2207.jpg"] {
+    object-position: 50% 62%;
+  }
+  .page-hero .arch__frame img[src$="/mobility-a0003.jpg"] {
+    object-position: 50% 60%;
+  }
 }
 .page-hero .arch__badge {
   top: 16px;

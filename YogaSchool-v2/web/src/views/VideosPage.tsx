@@ -60,16 +60,18 @@ export default function VideosPage() {
           <Reveal delay={1} className="arch">
             {" "}
             <div className="arch__frame">
-              <img loading="lazy"
-                decoding="async"
-                src="/images/gallery/2026/full/yoga-2311-banner.jpg"
-                alt="A student lying on her mat lifting her legs with a strap"
-                width="2000"
-                height="857"
-                /* Client, 24 Dec 2026: frame on the student, not the air conditioners. The banner copy has the ceiling
-                   and air conditioners trimmed off, so they stay out on tablets and phones too. */
-                style={{ objectPosition: "78% 75%" }}
-              />
+              <picture>
+                {/* Wide screens: the same photo with a soft extension on the left, so the raised legs fit the banner. */}
+                <source media="(min-width: 768px)" srcSet="/images/gallery/2026/full/yoga-2311-wide.jpg" width={3400} height={920} />
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/images/gallery/2026/full/yoga-2311.jpg"
+                  alt="A student lying on her mat lifting her legs with a strap"
+                  width="2000"
+                  height="1260"
+                />
+              </picture>
             </div>{" "}
           </Reveal>{" "}
         </div>{" "}
