@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { Footer } from "@/components/Footer";
+import { GtmNoScript } from "@/components/GoogleTagManager";
+import { GtmEvents } from "@/components/GtmEvents";
 import { Header } from "@/components/Header";
+import { NoJsOff } from "@/components/NoJs";
 import { Sprite } from "@/components/Sprite";
 
 export const metadata = { title: "Page not found | The Yoga School Cairns", robots: { index: false } };
@@ -8,6 +11,9 @@ export const metadata = { title: "Page not found | The Yoga School Cairns", robo
 export default function NotFound() {
   return (
     <>
+      <GtmNoScript />
+      <NoJsOff />
+      <GtmEvents />
       <Sprite />
       <Header />
       <main id="main">

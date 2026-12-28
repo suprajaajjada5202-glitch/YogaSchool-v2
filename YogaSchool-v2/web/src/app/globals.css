@@ -5129,17 +5129,21 @@ body::after {
     background: linear-gradient(90deg, #000000bf 40%, #07122400 51%, #07122400 25%);
   }
 }
-/* .page-hero--photo-top (Videos; client, 28 Dec 2026): on phones the photo is a clear band at the top and the text
-   sits below it on the dark background, so the person in the photo is not hidden behind the heading */
+/* .page-hero--photo-top (Videos, Prices, Knoff Yoga, Classes; client, 28 Dec 2026): on phones the photo is a clear
+   band at the top and the text sits below it on the dark background, so the people in the photo are not hidden
+   behind the heading. The photo badge sits at the foot of the band, clear of faces at the top. */
 @media (max-width: 767.98px) {
-  .page-hero--photo-top {
+  .page-hero.page-hero--photo-top {
     padding-top: calc(60vw + var(--s-4));
   }
-  .page-hero--photo-top .arch__frame {
+  .page-hero.page-hero--photo-top .arch__frame {
     inset: 0 0 auto 0;
     height: 60vw;
   }
-  .page-hero--photo-top::before {
+  .page-hero.page-hero--photo-top .arch__badge {
+    top: calc(60vw - 60px);
+  }
+  .page-hero.page-hero--photo-top::before {
     background: linear-gradient(
       180deg,
       rgba(7, 18, 36, 0) 0,

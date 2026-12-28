@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, type FocusEvent, type FormEvent } from "react";
+import { pushToDataLayer } from "@/lib/gtm";
 import { Reveal } from "./Reveal";
 
 const ENQUIRIES = [
@@ -68,6 +69,9 @@ export function ContactForm() {
       return;
     }
     setStatus("sending");
+    // Read before the form is reset: the spam-trap field and the chosen enquiry type (a fixed list, no personal data)
+    const trapped = Boolean((form.elements.namedItem("website") as HTMLInputElement | null)?.value);
+    const enquiryType = enquiry || "not_specified";
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
@@ -75,9 +79,14 @@ export function ContactForm() {
         body: JSON.stringify(Object.fromEntries(new FormData(form))),
       });
       if (!res.ok) throw new Error(String(res.status));
+      const result: { stored?: boolean } | null = await res.json().catch(() => null);
       form.reset();
       setEnquiry("");
       setStatus("sent");
+      // GTM conversion event: only when the server confirms the message was saved, never for the spam trap, and
+      // never with the visitor's name, phone, email or message
+      if (result?.stored === true && !trapped)
+        pushToDataLayer({ event: "contact_form_submit", form_id: "contact-form", enquiry_type: enquiryType });
     } catch {
       setStatus("error");
     }

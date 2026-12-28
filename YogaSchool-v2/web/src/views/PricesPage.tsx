@@ -15,7 +15,7 @@ export default async function PricesPage() {
   return (
     <>
       {" "}
-      <section className="page-hero">
+      <section className="page-hero page-hero--photo-top">
         {" "}
         <svg className="blob blob--a" viewBox="0 0 500 500" aria-hidden="true">
           <path

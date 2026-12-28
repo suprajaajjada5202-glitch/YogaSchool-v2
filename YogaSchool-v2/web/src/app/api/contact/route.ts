@@ -39,5 +39,7 @@ export async function POST(req: Request) {
     console.error("[contact] Supabase insert failed", res.status, await res.text());
     return NextResponse.json({ error: "Could not send" }, { status: 502 });
   }
-  return NextResponse.json({ ok: true });
+  // stored: only a message really saved says so (the spam trap above answers ok without it), so the form's
+  // contact_form_submit event for GTM counts genuine enquiries only
+  return NextResponse.json({ ok: true, stored: true });
 }
