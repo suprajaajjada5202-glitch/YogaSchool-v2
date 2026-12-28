@@ -5187,14 +5187,16 @@ body::after {
 .page-hero .arch__frame img {
   object-position: 50% 40%;
 }
+/* Prices banner (yoga-2191; client, 28 Dec 2026): keep the very top of the photo on every screen, so the teacher's
+   head is never trimmed (her head is only ~5% below the top edge of the photo). */
+.page-hero .arch__frame img[src$="/yoga-2191.jpg"] {
+  object-position: 50% 0%;
+}
 /* Desktop banners are a wide strip, so each photo is trimmed top and bottom. This picks, per photo, which part
    stays in view so heads are not cut (0% keeps the top, 100% the bottom). New banner photo: add a line here. */
 @media (min-width: 768px) {
   .page-hero .arch__frame img[src$="/yoga-2311.jpg"] {
     object-position: 100% 50%;
-  }
-  .page-hero .arch__frame img[src$="/yoga-2191.jpg"] {
-    object-position: 50% 12%;
   }
   .page-hero .arch__frame img[src$="/yoga-2213.jpg"] {
     object-position: 50% 12%;
