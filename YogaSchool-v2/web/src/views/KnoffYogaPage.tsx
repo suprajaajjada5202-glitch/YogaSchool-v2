@@ -63,10 +63,12 @@ export default function KnoffYogaPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2287.jpg"
-                alt="A teacher adjusting a student in downward dog in front of The Yoga School logo"
+                src="/images/gallery/2026/full/yoga-2202.jpg"
+                alt="A class lying on their backs with knees bent to one side, beneath The Yoga School logo"
                 width="2000"
-                height="1344"
+                height="1334"
+                /* Framed so the teacher standing at the back shows in full */
+                style={{ objectPosition: "50% 15%" }}
               />
             </div>{" "}
             <p className="arch__badge">

@@ -93,10 +93,12 @@ export default async function ClassesPage() {
               <img
                 loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2190.jpg"
-                alt="A class in chair pose across the studio at The Yoga School"
+                src="/images/gallery/2026/full/yoga-2206.jpg"
+                alt="A class lying in a supine twist while a teacher adjusts a student"
                 width="2000"
-                height="1334"
+                height="1274"
+                /* Framed on the students at the front, so their faces are not cut */
+                style={{ objectPosition: "50% 78%" }}
               />
             </div>{" "}
             <p className="arch__badge">

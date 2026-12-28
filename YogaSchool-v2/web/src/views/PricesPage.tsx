@@ -72,6 +72,8 @@ export default async function PricesPage() {
                 alt="A class in downward dog with a teacher walking between the mats"
                 width="2000"
                 height="1374"
+                /* Client, 24 Dec 2026: show more of the class and the teacher's head */
+                style={{ objectPosition: "55% 4%" }}
               />
             </div>{" "}
             <p className="arch__badge">

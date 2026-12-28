@@ -5129,6 +5129,26 @@ body::after {
     background: linear-gradient(90deg, #000000bf 40%, #07122400 51%, #07122400 25%);
   }
 }
+/* .page-hero--photo-top (Videos; client, 28 Dec 2026): on phones the photo is a clear band at the top and the text
+   sits below it on the dark background, so the person in the photo is not hidden behind the heading */
+@media (max-width: 767.98px) {
+  .page-hero--photo-top {
+    padding-top: calc(60vw + var(--s-4));
+  }
+  .page-hero--photo-top .arch__frame {
+    inset: 0 0 auto 0;
+    height: 60vw;
+  }
+  .page-hero--photo-top::before {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 18, 36, 0) 0,
+      rgba(7, 18, 36, 0) calc(60vw - 56px),
+      var(--c-primary-950) 60vw,
+      var(--c-primary-950) 100%
+    );
+  }
+}
 .page-hero .blob {
   display: none;
 }

@@ -9,7 +9,7 @@ export default function VideosPage() {
   return (
     <>
       {" "}
-      <section className="page-hero">
+      <section className="page-hero page-hero--photo-top">
         {" "}
         <svg className="blob blob--a" viewBox="0 0 500 500" aria-hidden="true">
           <path
@@ -62,10 +62,13 @@ export default function VideosPage() {
             <div className="arch__frame">
               <img loading="lazy"
                 decoding="async"
-                src="/images/gallery/2026/full/yoga-2311.jpg"
+                src="/images/gallery/2026/full/yoga-2311-banner.jpg"
                 alt="A student lying on her mat lifting her legs with a strap"
                 width="2000"
-                height="1260"
+                height="857"
+                /* Client, 24 Dec 2026: frame on the student, not the air conditioners. The banner copy has the ceiling
+                   and air conditioners trimmed off, so they stay out on tablets and phones too. */
+                style={{ objectPosition: "78% 75%" }}
               />
             </div>{" "}
           </Reveal>{" "}
