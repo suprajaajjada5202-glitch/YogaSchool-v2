@@ -2,6 +2,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { ensureGtmLoaded, pushToDataLayer } from "@/lib/gtm";
+import { ensureMetaPixelLoaded, trackMetaPageView } from "@/lib/metaPixel";
 
 /* dataLayer events for GTM (the event list is in lib/gtm.ts). Mounted once on every public page
    (app/(site)/layout.tsx and the 404 page). */
@@ -112,12 +113,14 @@ export function GtmEvents() {
     }
     if (path === lastPath) return;
     lastPath = path;
+    trackMetaPageView(); // the Meta Pixel's PageView for this page change (lib/metaPixel.ts)
     const flush = sendPageView(path, window.location.href);
     return flush; // a quick second page change sends this one at once instead of dropping it
   }, [pathname]);
 
   useEffect(() => {
     ensureGtmLoaded(); // no-op on normal pages, where the <head> loader has already started GTM
+    ensureMetaPixelLoaded(); // the same for the Meta Pixel
     // Capture phase: runs before any other click handler, and before the browser leaves for an outside site
     document.addEventListener("click", onLinkClick, true);
     document.addEventListener("auxclick", onLinkClick, true);

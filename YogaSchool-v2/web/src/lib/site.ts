@@ -2,6 +2,9 @@ export const SITE_URL = "https://theyogaschool.com.au";
 /** Google Tag Manager container (GA4 + Google Ads), sent by the client 27 Dec 2026. The only place the ID is set:
     lib/gtm.ts builds the loader and the no-JavaScript iframe from it. */
 export const GTM_ID = "GTM-TS6P593D";
+/** Meta (Facebook) Pixel, sent by the client 30 Dec 2026. The only place the ID is set: lib/metaPixel.ts builds the
+    loader and the no-JavaScript image from it. */
+export const META_PIXEL_ID = "597281320875404";
 export const LOGO =
   "https://3989ac5bcbe1edfc864a-0a7f10f87519dba22d2dbc6233a731e5.ssl.cf2.rackcdn.com/TheYogaSchool/Site_Logo2.png";
 export const OFFER_URL = "https://momence.com/The-Yoga-School/membership/30-days-$99-NS-intro-offer-special!/113989";

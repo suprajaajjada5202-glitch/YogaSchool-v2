@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { GTM_LOADER } from "@/lib/gtm";
+import { META_PIXEL_LOADER } from "@/lib/metaPixel";
 import { LOGO, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -24,6 +25,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Google Tag Manager, as high in <head> as possible (Google's standard install). Plain inline script, so it is
             in the HTML the server sends and runs once per page load; it skips /admin itself (lib/gtm.ts) */}
         <script id="gtm-loader" dangerouslySetInnerHTML={{ __html: GTM_LOADER }} />
+        {/* Meta (Facebook) Pixel, the same way: inline, once per page load, skips /admin itself (lib/metaPixel.ts) */}
+        <script id="meta-pixel-loader" dangerouslySetInnerHTML={{ __html: META_PIXEL_LOADER }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}

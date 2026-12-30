@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { GtmNoScript } from "@/components/GoogleTagManager";
 import { GtmEvents } from "@/components/GtmEvents";
+import { MetaPixelNoScript } from "@/components/MetaPixel";
 import { Header } from "@/components/Header";
 import { NoJsOff } from "@/components/NoJs";
 import { Sprite } from "@/components/Sprite";
@@ -13,6 +14,7 @@ export default function NotFound() {
     <>
       <GtmNoScript />
       <NoJsOff />
+      <MetaPixelNoScript />
       <GtmEvents />
       <Sprite />
       <Header />
